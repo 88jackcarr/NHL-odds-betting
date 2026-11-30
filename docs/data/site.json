@@ -1,6 +1,6 @@
 {
- "updated": "Sun Nov 29, 4:19 PM CT",
- "run": "picks",
+ "updated": "Sun Nov 29, 7:14 PM CT",
+ "run": "close",
  "date": "2026-11-29",
  "has_odds": true,
  "diagnostics": [
@@ -8,9 +8,9 @@
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 4 teams.",
-  "Odds: loaded 7 NHL games with prices (7 listed by the API), 7 with over/under lines."
+  "Odds: loaded 6 NHL games with prices (6 listed by the API), 6 with over/under lines."
  ],
- "odds_credits_left": "261",
+ "odds_credits_left": "259",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -30,7 +30,7 @@
    "state": "OFF",
    "home_streak": 4,
    "away_streak": -2,
-   "model_home": 0.2689,
+   "model_home": 0.2688,
    "pick": null,
    "home_goalie": "Spencer Knight",
    "home_goalie_status": "Confirmed",
@@ -50,10 +50,10 @@
    "time": "4:00 PM",
    "home": "BOS",
    "away": "VAN",
-   "state": "LIVE",
+   "state": "OFF",
    "home_streak": -2,
    "away_streak": -3,
-   "model_home": 0.7763,
+   "model_home": 0.7766,
    "pick": null,
    "home_goalie": "Michael DiPietro",
    "home_goalie_status": "Confirmed",
@@ -63,28 +63,9 @@
    "away_goalie_status": "Confirmed",
    "away_goalie_gsax": -0.181,
    "away_goalie_swap": 0.025,
-   "market_home": 0.8037,
-   "blend_home": 0.79,
-   "best_home": -300,
-   "best_home_book": "LowVig.ag",
-   "best_away": 425,
-   "best_away_book": "BetMGM",
-   "ev_home": 0.0533,
-   "ev_away": 0.1025,
    "total": {
     "expected": 6.49,
-    "pick": null,
-    "line": 6.5,
-    "model_over": 0.5088,
-    "market_over": 0.5408,
-    "blend_over": 0.5296,
-    "push": 0.0,
-    "best_over": 101,
-    "best_over_book": "LowVig.ag",
-    "best_under": 114,
-    "best_under_book": "DraftKings",
-    "ev_over": 0.0645,
-    "ev_under": 0.0067
+    "pick": null
    }
   }
  ],
@@ -1542,27 +1523,27 @@
   "overall": {
    "log_loss": 0.6665,
    "brier": 0.2371,
-   "accuracy": 0.5865
+   "accuracy": 0.5866
   },
   "baselines": {
    "always_home_rate": {
     "log_loss": 0.691,
     "brier": 0.2489,
-    "accuracy": 0.5344
+    "accuracy": 0.5345
    },
    "elo_only": {
-    "log_loss": 0.6724,
+    "log_loss": 0.6723,
     "brier": 0.2398,
     "accuracy": 0.5806
    }
   },
   "goalie_effect": {
-   "log_loss_without": 0.6664,
+   "log_loss_without": 0.6663,
    "log_loss_with": 0.6665,
    "helps": false
   },
   "streak_effect": {
-   "log_loss_without_streaks": 0.6665,
+   "log_loss_without_streaks": 0.6664,
    "log_loss_with_streaks": 0.6665,
    "helps": false
   },
@@ -1597,10 +1578,10 @@
    },
    {
     "season": "2026-27",
-    "games": 428,
-    "log_loss": 0.6586,
-    "brier": 0.233,
-    "accuracy": 0.6098
+    "games": 429,
+    "log_loss": 0.6576,
+    "brier": 0.2326,
+    "accuracy": 0.6107
    }
   ],
   "calibration": [
@@ -1637,7 +1618,7 @@
    {
     "predicted": 0.741,
     "actual": 0.732,
-    "games": 511
+    "games": 512
    },
    {
     "predicted": 0.828,
@@ -1648,11 +1629,11 @@
   "importance": [
    {
     "feature": "elo_diff",
-    "weight": 0.2671
+    "weight": 0.2673
    },
    {
     "feature": "xg_season_diff",
-    "weight": 0.2309
+    "weight": 0.2308
    },
    {
     "feature": "away_b2b",
@@ -1660,11 +1641,11 @@
    },
    {
     "feature": "xg5_l10_diff",
-    "weight": 0.1063
+    "weight": 0.1067
    },
    {
     "feature": "win_l10_diff",
-    "weight": -0.0805
+    "weight": -0.0807
    },
    {
     "feature": "home_b2b",
@@ -1676,15 +1657,15 @@
    },
    {
     "feature": "gd_l10_diff",
-    "weight": -0.0234
+    "weight": -0.0235
    },
    {
     "feature": "goalie_swap_diff",
-    "weight": 0.0221
+    "weight": 0.0222
    },
    {
     "feature": "gd_season_diff",
-    "weight": 0.0137
+    "weight": 0.0142
    },
    {
     "feature": "streak_diff",
@@ -1692,7 +1673,7 @@
    },
    {
     "feature": "xg_l10_diff",
-    "weight": -0.0044
+    "weight": -0.0046
    }
   ],
   "note": "This measures prediction quality, not betting ROI. Free historical odds aren't available, so real ROI and closing line value are tracked going forward in the bet log."
@@ -1715,7 +1696,7 @@
    "away_xgf",
    "away_xga"
   ],
-  "games": 6020,
+  "games": 6021,
   "avg_total": 6.23,
   "lines": {
    "5.5": {
@@ -1725,17 +1706,17 @@
     "calibration": [
      {
       "predicted": 0.526,
-      "actual": 0.517,
-      "games": 1204
+      "actual": 0.518,
+      "games": 1205
      },
      {
       "predicted": 0.567,
-      "actual": 0.566,
+      "actual": 0.565,
       "games": 1204
      },
      {
       "predicted": 0.593,
-      "actual": 0.559,
+      "actual": 0.56,
       "games": 1204
      },
      {
@@ -1757,8 +1738,8 @@
     "calibration": [
      {
       "predicted": 0.41,
-      "actual": 0.415,
-      "games": 1204
+      "actual": 0.416,
+      "games": 1205
      },
      {
       "predicted": 0.451,
