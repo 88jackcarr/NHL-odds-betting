@@ -1,5 +1,5 @@
 {
- "updated": "Sun Nov 29, 7:14 PM CT",
+ "updated": "Sun Nov 29, 8:06 PM CT",
  "run": "close",
  "date": "2026-11-29",
  "has_odds": true,
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 4 teams.",
   "Odds: loaded 6 NHL games with prices (6 listed by the API), 6 with over/under lines."
  ],
- "odds_credits_left": "259",
+ "odds_credits_left": "257",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
