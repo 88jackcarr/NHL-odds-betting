@@ -1,18 +1,18 @@
 {
- "updated": "Sun Nov 29, 9:08 PM CT",
+ "updated": "Sun Nov 29, 10:16 PM CT",
  "run": "close",
  "date": "2026-11-29",
  "has_odds": true,
  "diagnostics": [
-  "xG: MoneyPuck failed for 1 teams, e.g. PHI: RuntimeError no MoneyPuck file found",
+  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
   "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020427).",
-  "xG: used saved data for 1 teams (PHI).",
+  "xG: used saved data for 1 teams (NYI).",
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 4 teams.",
   "Odds: loaded 6 NHL games with prices (6 listed by the API), 6 with over/under lines."
  ],
- "odds_credits_left": "255",
+ "odds_credits_left": "253",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
