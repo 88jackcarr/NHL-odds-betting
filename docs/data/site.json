@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 1, 3:30 AM CT",
+ "updated": "Tue Dec 1, 4:24 AM CT",
  "run": "close",
  "date": "2026-12-01",
  "has_odds": true,
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 18 teams.",
   "Odds: loaded 9 NHL games with prices (9 listed by the API), 9 with over/under lines."
  ],
- "odds_credits_left": "494",
+ "odds_credits_left": "492",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -244,9 +244,9 @@
    "pick": {
     "team": "BUF",
     "side": "away",
-    "odds": 126,
-    "ev": 0.0514,
-    "stake": 1.0
+    "odds": 125,
+    "ev": 0.0467,
+    "stake": 0.9
    },
    "home_goalie": "Devon Levi",
    "home_goalie_status": "Confirmed",
@@ -260,24 +260,24 @@
    "blend_home": 0.5348,
    "best_home": -135,
    "best_home_book": "LowVig.ag",
-   "best_away": 126,
-   "best_away_book": "FanDuel",
+   "best_away": 125,
+   "best_away_book": "BetRivers",
    "ev_home": -0.0691,
-   "ev_away": 0.0514,
+   "ev_away": 0.0467,
    "total": {
     "expected": 6.33,
     "pick": null,
     "line": 6.5,
     "model_over": 0.4739,
-    "market_over": 0.4968,
-    "blend_over": 0.4888,
+    "market_over": 0.4892,
+    "blend_over": 0.4838,
     "push": 0.0,
     "best_over": -101,
     "best_over_book": "LowVig.ag",
     "best_under": -110,
     "best_under_book": "DraftKings",
-    "ev_over": -0.0272,
-    "ev_under": -0.0241
+    "ev_over": -0.0371,
+    "ev_under": -0.0146
    }
   },
   {
@@ -390,11 +390,11 @@
    "away_goalie_swap": -0.014,
    "market_home": 0.4632,
    "blend_home": 0.4476,
-   "best_home": 116,
+   "best_home": 114,
    "best_home_book": "LowVig.ag",
    "best_away": -125,
    "best_away_book": "DraftKings",
-   "ev_home": -0.0333,
+   "ev_home": -0.0422,
    "ev_away": -0.0056,
    "total": {
     "expected": 6.23,
@@ -487,7 +487,7 @@
    "goalies": "Jake Oettinger (Reported) @ Joey Daccord (Reported)",
    "close_fair": 0.386,
    "clv": -0.0274,
-   "clv_at": "2026-12-01 03:30",
+   "clv_at": "2026-12-01 04:24",
    "result": null,
    "profit": null
   },
@@ -510,7 +510,7 @@
    "goalies": "Ukko-Pekka Luukkonen (Reported) @ Devon Levi (Confirmed)",
    "close_fair": 0.4344,
    "clv": -0.0183,
-   "clv_at": "2026-12-01 03:30",
+   "clv_at": "2026-12-01 04:24",
    "result": null,
    "profit": null
   },

@@ -65,5 +65,5 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-11-28 16:16,2026-11-28,2026020424,UTA @ DAL,ML,,UTA,away,BetRivers,135,0.5308,0.4232,0.477,0.121,2.0,Sebastian Cossa (Likely) @ Jake Oettinger (Confirmed),0.4255,-0.0,2026-11-28 18:24,L,-2.0
 2026-11-28 16:16,2026-11-28,2026020425,SJS @ COL,ML,,COL,home,BetUS,-220,0.7525,0.6704,0.7114,0.0348,1.9,Alex Nedeljkovic (Confirmed) @ Scott Wedgewood (Likely),0.6704,-0.0248,2026-11-28 19:29,W,0.864
 2026-11-28 16:16,2026-11-28,2026020427,EDM @ SEA,ML,,SEA,home,Bovada,147,0.4775,0.3982,0.4379,0.0815,1.4,Devon Levi (Reported) @ Joey Daccord (Reported),0.4179,0.0322,2026-11-28 20:48,L,-1.4
-2026-12-01 00:15,2026-12-01,2026020441,BUF @ EDM,ML,,BUF,away,FanDuel,126,0.496,0.4328,0.4644,0.0496,1.0,Ukko-Pekka Luukkonen (Reported) @ Devon Levi (Confirmed),0.4344,-0.0183,2026-12-01 03:30,,
-2026-12-01 00:15,2026-12-01,2026020442,DAL @ SEA,ML,,SEA,home,FanDuel,152,0.4364,0.3929,0.4147,0.045,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.386,-0.0274,2026-12-01 03:30,,
+2026-12-01 00:15,2026-12-01,2026020441,BUF @ EDM,ML,,BUF,away,FanDuel,126,0.496,0.4328,0.4644,0.0496,1.0,Ukko-Pekka Luukkonen (Reported) @ Devon Levi (Confirmed),0.4344,-0.0183,2026-12-01 04:24,,
+2026-12-01 00:15,2026-12-01,2026020442,DAL @ SEA,ML,,SEA,home,FanDuel,152,0.4364,0.3929,0.4147,0.045,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.386,-0.0274,2026-12-01 04:24,,
