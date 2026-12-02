@@ -1,6 +1,6 @@
 {
- "updated": "Wed Dec 2, 7:19 AM CT",
- "run": "picks",
+ "updated": "Wed Dec 2, 9:33 AM CT",
+ "run": "close",
  "date": "2026-12-02",
  "has_odds": true,
  "diagnostics": [
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 6 teams.",
   "Odds: loaded 3 NHL games with prices (3 listed by the API), 3 with over/under lines."
  ],
- "odds_credits_left": "488",
+ "odds_credits_left": "486",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -57,17 +57,17 @@
    "total": {
     "expected": 5.98,
     "pick": null,
-    "line": 6.0,
-    "model_over": 0.4673,
-    "market_over": 0.4857,
-    "blend_over": 0.4793,
-    "push": 0.107,
-    "best_over": -102,
-    "best_over_book": "BetOnline.ag",
-    "best_under": -114,
-    "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0454,
-    "ev_under": -0.0201
+    "line": 5.5,
+    "model_over": 0.5242,
+    "market_over": 0.5325,
+    "blend_over": 0.5296,
+    "push": 0.0,
+    "best_over": -120,
+    "best_over_book": "FanDuel",
+    "best_under": 110,
+    "best_under_book": "BetRivers",
+    "ev_over": -0.0291,
+    "ev_under": -0.0121
    }
   },
   {
@@ -88,28 +88,28 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": -0.251,
    "away_goalie_swap": -0.07,
-   "market_home": 0.5533,
-   "blend_home": 0.5476,
-   "best_home": -133,
-   "best_home_book": "BetOnline.ag",
-   "best_away": 120,
-   "best_away_book": "BetRivers",
-   "ev_home": -0.0407,
-   "ev_away": -0.0047,
+   "market_home": 0.5628,
+   "blend_home": 0.5523,
+   "best_home": -135,
+   "best_home_book": "Bovada",
+   "best_away": 125,
+   "best_away_book": "BetOnline.ag",
+   "ev_home": -0.0386,
+   "ev_away": 0.0073,
    "total": {
     "expected": 6.4,
     "pick": null,
     "line": 6.5,
     "model_over": 0.4906,
-    "market_over": 0.4848,
-    "blend_over": 0.4868,
+    "market_over": 0.486,
+    "blend_over": 0.4876,
     "push": 0.0,
     "best_over": 101,
     "best_over_book": "BetOnline.ag",
     "best_under": -114,
     "best_under_book": "FanDuel",
-    "ev_over": -0.0215,
-    "ev_under": -0.0367
+    "ev_over": -0.0199,
+    "ev_under": -0.0381
    }
   },
   {
@@ -140,24 +140,24 @@
    "blend_home": 0.5732,
    "best_home": -125,
    "best_home_book": "BetUS",
-   "best_away": 116,
+   "best_away": 114,
    "best_away_book": "BetRivers",
    "ev_home": 0.0318,
-   "ev_away": -0.0782,
+   "ev_away": -0.0867,
    "total": {
     "expected": 6.39,
     "pick": null,
     "line": 6.5,
     "model_over": 0.4889,
-    "market_over": 0.4764,
-    "blend_over": 0.4808,
+    "market_over": 0.4742,
+    "blend_over": 0.4794,
     "push": 0.0,
     "best_over": 110,
     "best_over_book": "DraftKings",
     "best_under": -120,
     "best_under_book": "BetMGM",
-    "ev_over": 0.0096,
-    "ev_under": -0.0481
+    "ev_over": 0.0067,
+    "ev_under": -0.0455
    }
   }
  ],
@@ -170,9 +170,9 @@
   "units_staked": 86.4,
   "units_profit": -6.52,
   "roi": -0.0755,
-  "avg_clv": -0.0188,
-  "beat_close_pct": 0.2,
-  "clv_bets": 25
+  "avg_clv": -0.0192,
+  "beat_close_pct": 0.185,
+  "clv_bets": 27
  },
  "record_by_market": {
   "all": {
@@ -184,9 +184,9 @@
    "units_staked": 86.4,
    "units_profit": -6.52,
    "roi": -0.0755,
-   "avg_clv": -0.0188,
-   "beat_close_pct": 0.2,
-   "clv_bets": 25
+   "avg_clv": -0.0192,
+   "beat_close_pct": 0.185,
+   "clv_bets": 27
   },
   "moneyline": {
    "bets": 65,
@@ -197,9 +197,9 @@
    "units_staked": 82.9,
    "units_profit": -7.61,
    "roi": -0.0918,
-   "avg_clv": -0.0188,
-   "beat_close_pct": 0.2,
-   "clv_bets": 25
+   "avg_clv": -0.0192,
+   "beat_close_pct": 0.185,
+   "clv_bets": 27
   },
   "totals": {
    "bets": 3,
@@ -235,7 +235,7 @@
    "goalies": "Nico Daws (Reported) @ Karel Vejmelka (Reported)",
    "close_fair": 0.5427,
    "clv": -0.0231,
-   "clv_at": "2026-12-02 07:19",
+   "clv_at": "2026-12-02 09:33",
    "result": null,
    "profit": null
   },
@@ -258,7 +258,7 @@
    "goalies": "Andrei Vasilevskiy (Reported) @ Jacob Fowler (Reported)",
    "close_fair": 0.4474,
    "clv": -0.0247,
-   "clv_at": "2026-12-02 07:19",
+   "clv_at": "2026-12-02 09:33",
    "result": null,
    "profit": null
   },
