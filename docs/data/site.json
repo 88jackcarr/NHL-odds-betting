@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 2, 9:33 AM CT",
+ "updated": "Wed Dec 2, 10:20 AM CT",
  "run": "close",
  "date": "2026-12-02",
  "has_odds": true,
@@ -8,9 +8,9 @@
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 6 teams.",
-  "Odds: loaded 3 NHL games with prices (3 listed by the API), 3 with over/under lines."
+  "Odds: loaded 15 NHL games with prices (15 listed by the API), 15 with over/under lines."
  ],
- "odds_credits_left": "486",
+ "odds_credits_left": "484",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -34,26 +34,26 @@
    "pick": {
     "team": "TBL",
     "side": "away",
-    "odds": 118,
-    "ev": 0.1264,
+    "odds": 120,
+    "ev": 0.1338,
     "stake": 2.0
    },
    "home_goalie": "Jacob Fowler",
-   "home_goalie_status": "Reported",
+   "home_goalie_status": "Confirmed",
    "home_goalie_gsax": 0.321,
    "home_goalie_swap": 0.052,
    "away_goalie": "Andrei Vasilevskiy",
    "away_goalie_status": "Reported",
    "away_goalie_gsax": 0.162,
    "away_goalie_swap": 0.025,
-   "market_home": 0.5526,
-   "blend_home": 0.4833,
-   "best_home": -132,
-   "best_home_book": "BetRivers",
-   "best_away": 118,
-   "best_away_book": "BetOnline.ag",
-   "ev_home": -0.1505,
-   "ev_away": 0.1264,
+   "market_home": 0.5552,
+   "blend_home": 0.4846,
+   "best_home": -133,
+   "best_home_book": "Bovada",
+   "best_away": 120,
+   "best_away_book": "BetRivers",
+   "ev_home": -0.151,
+   "ev_away": 0.1338,
    "total": {
     "expected": 5.98,
     "pick": null,
@@ -64,10 +64,10 @@
     "push": 0.0,
     "best_over": -120,
     "best_over_book": "FanDuel",
-    "best_under": 110,
+    "best_under": 112,
     "best_under_book": "BetRivers",
     "ev_over": -0.0291,
-    "ev_under": -0.0121
+    "ev_under": -0.0027
    }
   },
   {
@@ -88,14 +88,14 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": -0.251,
    "away_goalie_swap": -0.07,
-   "market_home": 0.5628,
-   "blend_home": 0.5523,
-   "best_home": -135,
-   "best_home_book": "Bovada",
-   "best_away": 125,
-   "best_away_book": "BetOnline.ag",
-   "ev_home": -0.0386,
-   "ev_away": 0.0073,
+   "market_home": 0.5526,
+   "blend_home": 0.5472,
+   "best_home": -130,
+   "best_home_book": "BetOnline.ag",
+   "best_away": 120,
+   "best_away_book": "BetRivers",
+   "ev_home": -0.0318,
+   "ev_away": -0.0039,
    "total": {
     "expected": 6.4,
     "pick": null,
@@ -104,11 +104,11 @@
     "market_over": 0.486,
     "blend_over": 0.4876,
     "push": 0.0,
-    "best_over": 101,
+    "best_over": 100,
     "best_over_book": "BetOnline.ag",
     "best_under": -114,
     "best_under_book": "FanDuel",
-    "ev_over": -0.0199,
+    "ev_over": -0.0248,
     "ev_under": -0.0381
    }
   },
@@ -149,15 +149,15 @@
     "pick": null,
     "line": 6.5,
     "model_over": 0.4889,
-    "market_over": 0.4742,
-    "blend_over": 0.4794,
+    "market_over": 0.4773,
+    "blend_over": 0.4814,
     "push": 0.0,
-    "best_over": 110,
+    "best_over": 105,
     "best_over_book": "DraftKings",
     "best_under": -120,
     "best_under_book": "BetMGM",
-    "ev_over": 0.0067,
-    "ev_under": -0.0455
+    "ev_over": -0.0131,
+    "ev_under": -0.0492
    }
   }
  ],
@@ -170,7 +170,7 @@
   "units_staked": 86.4,
   "units_profit": -6.52,
   "roi": -0.0755,
-  "avg_clv": -0.0192,
+  "avg_clv": -0.0194,
   "beat_close_pct": 0.185,
   "clv_bets": 27
  },
@@ -184,7 +184,7 @@
    "units_staked": 86.4,
    "units_profit": -6.52,
    "roi": -0.0755,
-   "avg_clv": -0.0192,
+   "avg_clv": -0.0194,
    "beat_close_pct": 0.185,
    "clv_bets": 27
   },
@@ -197,7 +197,7 @@
    "units_staked": 82.9,
    "units_profit": -7.61,
    "roi": -0.0918,
-   "avg_clv": -0.0192,
+   "avg_clv": -0.0194,
    "beat_close_pct": 0.185,
    "clv_bets": 27
   },
@@ -235,7 +235,7 @@
    "goalies": "Nico Daws (Reported) @ Karel Vejmelka (Reported)",
    "close_fair": 0.5427,
    "clv": -0.0231,
-   "clv_at": "2026-12-02 09:33",
+   "clv_at": "2026-12-02 10:20",
    "result": null,
    "profit": null
   },
@@ -256,9 +256,9 @@
    "ev": 0.1264,
    "stake": 2.0,
    "goalies": "Andrei Vasilevskiy (Reported) @ Jacob Fowler (Reported)",
-   "close_fair": 0.4474,
-   "clv": -0.0247,
-   "clv_at": "2026-12-02 09:33",
+   "close_fair": 0.4448,
+   "clv": -0.0304,
+   "clv_at": "2026-12-02 10:20",
    "result": null,
    "profit": null
   },

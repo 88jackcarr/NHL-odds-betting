@@ -67,5 +67,5 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-11-28 16:16,2026-11-28,2026020427,EDM @ SEA,ML,,SEA,home,Bovada,147,0.4775,0.3982,0.4379,0.0815,1.4,Devon Levi (Reported) @ Joey Daccord (Reported),0.4179,0.0322,2026-11-28 20:48,L,-1.4
 2026-12-01 00:15,2026-12-01,2026020441,BUF @ EDM,ML,,BUF,away,FanDuel,126,0.496,0.4328,0.4644,0.0496,1.0,Ukko-Pekka Luukkonen (Reported) @ Devon Levi (Confirmed),0.4344,-0.0183,2026-12-01 05:53,L,-1.0
 2026-12-01 00:15,2026-12-01,2026020442,DAL @ SEA,ML,,SEA,home,FanDuel,152,0.4364,0.3929,0.4147,0.045,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.386,-0.0274,2026-12-01 05:53,L,-0.7
-2026-12-02 07:19,2026-12-02,2026020445,TBL @ MTL,ML,,TBL,away,BetOnline.ag,118,0.586,0.4474,0.5167,0.1264,2.0,Andrei Vasilevskiy (Reported) @ Jacob Fowler (Reported),0.4474,-0.0247,2026-12-02 09:33,,
-2026-12-02 07:19,2026-12-02,2026020447,WPG @ UTA,ML,,UTA,home,BetUS,-125,0.6037,0.5427,0.5732,0.0318,1.0,Nico Daws (Reported) @ Karel Vejmelka (Reported),0.5427,-0.0231,2026-12-02 09:33,,
+2026-12-02 07:19,2026-12-02,2026020445,TBL @ MTL,ML,,TBL,away,BetOnline.ag,118,0.586,0.4474,0.5167,0.1264,2.0,Andrei Vasilevskiy (Reported) @ Jacob Fowler (Reported),0.4448,-0.0304,2026-12-02 10:20,,
+2026-12-02 07:19,2026-12-02,2026020447,WPG @ UTA,ML,,UTA,home,BetUS,-125,0.6037,0.5427,0.5732,0.0318,1.0,Nico Daws (Reported) @ Karel Vejmelka (Reported),0.5427,-0.0231,2026-12-02 10:20,,
