@@ -69,6 +69,6 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-01 00:15,2026-12-01,2026020442,DAL @ SEA,ML,,SEA,home,FanDuel,152,0.4364,0.3929,0.4147,0.045,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.386,-0.0274,2026-12-01 05:53,L,-0.7
 2026-12-02 07:19,2026-12-02,2026020445,TBL @ MTL,ML,,TBL,away,BetOnline.ag,118,0.586,0.4474,0.5167,0.1264,2.0,Andrei Vasilevskiy (Reported) @ Jacob Fowler (Reported),0.4436,-0.033,2026-12-02 12:14,W,2.36
 2026-12-02 07:19,2026-12-02,2026020447,WPG @ UTA,ML,,UTA,home,BetUS,-125,0.6037,0.5427,0.5732,0.0318,1.0,Nico Daws (Reported) @ Karel Vejmelka (Reported),0.5427,-0.0231,2026-12-02 12:14,W,0.8
-2026-12-03 11:34,2026-12-03,2026020450,COL @ DET,ML,,COL,away,BetOnline.ag,-133,0.6411,0.5635,0.6023,0.0551,1.8,Scott Wedgewood (Confirmed) @ Daniil Tarasov (Confirmed),0.5575,-0.0233,2026-12-03 14:08,,
-2026-12-03 11:34,2026-12-03,2026020451,SJS @ NYR,ML,,NYR,home,BetOnline.ag,-165,0.6811,0.6092,0.6452,0.0362,1.5,Alex Nedeljkovic (Confirmed) @ Dylan Garand (Confirmed),0.604,-0.0299,2026-12-03 14:08,,
-2026-12-03 11:34,2026-12-03,2026020457,DAL @ SEA,ML,,SEA,home,FanDuel,172,0.4103,0.3582,0.3843,0.0453,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.3428,-0.0676,2026-12-03 14:08,,
+2026-12-03 11:34,2026-12-03,2026020450,COL @ DET,ML,,COL,away,BetOnline.ag,-133,0.6411,0.5635,0.6023,0.0551,1.8,Scott Wedgewood (Confirmed) @ Daniil Tarasov (Confirmed),0.5575,-0.0233,2026-12-03 14:39,,
+2026-12-03 11:34,2026-12-03,2026020451,SJS @ NYR,ML,,NYR,home,BetOnline.ag,-165,0.6811,0.6092,0.6452,0.0362,1.5,Alex Nedeljkovic (Confirmed) @ Dylan Garand (Confirmed),0.604,-0.0299,2026-12-03 14:39,,
+2026-12-03 11:34,2026-12-03,2026020457,DAL @ SEA,ML,,SEA,home,FanDuel,172,0.4103,0.3582,0.3843,0.0453,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.3428,-0.0676,2026-12-03 14:39,,
