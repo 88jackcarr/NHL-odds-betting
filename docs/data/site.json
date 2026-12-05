@@ -1,18 +1,16 @@
 {
- "updated": "Fri Dec 4, 10:23 PM CT",
- "run": "close",
- "date": "2026-12-04",
+ "updated": "Sat Dec 5, 4:30 PM CT",
+ "run": "picks",
+ "date": "2026-12-05",
  "has_odds": true,
  "diagnostics": [
-  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
-  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020459).",
-  "xG: used saved data for 1 teams (NYI).",
+  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020463).",
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
-  "Goalies: Daily Faceoff listed starters for 8 teams.",
-  "Odds: loaded 14 NHL games with prices (14 listed by the API), 14 with over/under lines."
+  "Goalies: Daily Faceoff listed starters for 24 teams.",
+  "Odds: loaded 15 NHL games with prices (15 listed by the API), 15 with over/under lines."
  ],
- "odds_credits_left": "456",
+ "odds_credits_left": "454",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -25,139 +23,468 @@
  },
  "games": [
   {
-   "game_id": 2026020460,
-   "time": "6:00 PM",
-   "home": "NYI",
-   "away": "SJS",
+   "game_id": 2026020464,
+   "time": "12:00 PM",
+   "home": "BOS",
+   "away": "DET",
+   "state": "OFF",
+   "home_streak": -1,
+   "away_streak": -3,
+   "model_home": 0.6282,
+   "pick": null,
+   "home_goalie": "Jeremy Swayman",
+   "home_goalie_status": "Confirmed",
+   "home_goalie_gsax": 0.181,
+   "home_goalie_swap": -0.025,
+   "away_goalie": "John Gibson",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": -0.01,
+   "away_goalie_swap": -0.059,
+   "total": {
+    "expected": 6.02,
+    "pick": null
+   }
+  },
+  {
+   "game_id": 2026020465,
+   "time": "12:00 PM",
+   "home": "MTL",
+   "away": "FLA",
+   "state": "OFF",
+   "home_streak": -6,
+   "away_streak": 2,
+   "model_home": 0.5613,
+   "pick": null,
+   "home_goalie": "Jacob Fowler",
+   "home_goalie_status": "Confirmed",
+   "home_goalie_gsax": 0.333,
+   "home_goalie_swap": 0.056,
+   "away_goalie": "Akira Schmid",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.061,
+   "away_goalie_swap": 0.13,
+   "total": {
+    "expected": 6.04,
+    "pick": null
+   }
+  },
+  {
+   "game_id": 2026020466,
+   "time": "1:00 PM",
+   "home": "NSH",
+   "away": "CBJ",
    "state": "OFF",
    "home_streak": 1,
-   "away_streak": -3,
-   "model_home": 0.5852,
+   "away_streak": 2,
+   "model_home": 0.5818,
    "pick": null,
-   "home_goalie": "Semyon Varlamov",
+   "home_goalie": "Juuse Saros",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": 0.199,
-   "home_goalie_swap": -0.112,
-   "away_goalie": "Yaroslav Askarov",
+   "home_goalie_gsax": -0.034,
+   "home_goalie_swap": -0.035,
+   "away_goalie": "Cam Talbot",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": -0.216,
-   "away_goalie_swap": -0.087,
+   "away_goalie_gsax": -0.004,
+   "away_goalie_swap": -0.037,
    "total": {
-    "expected": 6.31,
+    "expected": 6.09,
     "pick": null
    }
   },
   {
-   "game_id": 2026020461,
-   "time": "7:00 PM",
-   "home": "STL",
-   "away": "CHI",
-   "state": "OFF",
-   "home_streak": -2,
-   "away_streak": -1,
-   "model_home": 0.748,
-   "pick": null,
-   "home_goalie": "Joel Hofer",
-   "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": 0.22,
-   "home_goalie_swap": 0.156,
-   "away_goalie": "Drew Commesso",
-   "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": 0.135,
-   "away_goalie_swap": 0.093,
-   "total": {
-    "expected": 6.16,
-    "pick": null
-   }
-  },
-  {
-   "game_id": 2026020462,
-   "time": "8:00 PM",
-   "home": "VAN",
-   "away": "BUF",
+   "game_id": 2026020467,
+   "time": "2:00 PM",
+   "home": "PIT",
+   "away": "NJD",
    "state": "LIVE",
-   "home_streak": -5,
-   "away_streak": 1,
-   "model_home": 0.3661,
+   "home_streak": 1,
+   "away_streak": 6,
+   "model_home": 0.4337,
    "pick": null,
-   "home_goalie": "Leevi Merilainen",
+   "home_goalie": "Arturs Silovs",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.184,
-   "home_goalie_swap": 0.048,
-   "away_goalie": "Colten Ellis",
+   "home_goalie_gsax": -0.25,
+   "home_goalie_swap": -0.059,
+   "away_goalie": "Jake Allen",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": 0.026,
-   "away_goalie_swap": 0.05,
-   "market_home": 0.1659,
-   "blend_home": 0.266,
-   "best_home": 475,
-   "best_home_book": "BetMGM",
-   "best_away": -700,
-   "best_away_book": "Bovada",
-   "ev_home": 0.5293,
-   "ev_away": -0.1611,
+   "away_goalie_gsax": -0.017,
+   "away_goalie_swap": -0.049,
+   "market_home": 0.1709,
+   "blend_home": 0.3023,
+   "best_home": 480,
+   "best_home_book": "FanDuel",
+   "best_away": -118,
+   "best_away_book": "MyBookie.ag",
+   "ev_home": 0.7532,
+   "ev_away": 0.289,
    "total": {
     "expected": 6.59,
     "pick": null,
     "line": 10.5,
-    "model_over": 0.0442,
-    "market_over": 0.5993,
-    "blend_over": 0.405,
+    "model_over": 0.0478,
+    "market_over": 0.6269,
+    "blend_over": 0.4242,
     "push": 0.0,
-    "best_over": -168,
+    "best_over": -196,
     "best_over_book": "FanDuel",
-    "best_under": 170,
-    "best_under_book": "MyBookie.ag",
-    "ev_over": -0.3539,
-    "ev_under": 0.6065
+    "best_under": 160,
+    "best_under_book": "BetMGM",
+    "ev_over": -0.3594,
+    "ev_under": 0.4971
    }
   },
   {
-   "game_id": 2026020463,
-   "time": "9:00 PM",
-   "home": "ANA",
-   "away": "SEA",
+   "game_id": 2026020468,
+   "time": "2:30 PM",
+   "home": "CGY",
+   "away": "WSH",
    "state": "LIVE",
-   "home_streak": -3,
-   "away_streak": 1,
-   "model_home": 0.6692,
+   "home_streak": -1,
+   "away_streak": -1,
+   "model_home": 0.3838,
    "pick": null,
-   "home_goalie": "Lukas Dostal",
+   "home_goalie": "Devin Cooley",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.294,
-   "home_goalie_swap": -0.215,
-   "away_goalie": "Joey Daccord",
+   "home_goalie_gsax": 0.275,
+   "home_goalie_swap": 0.231,
+   "away_goalie": "Logan Thompson",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": -0.034,
-   "away_goalie_swap": 0.056,
-   "market_home": 0.7582,
-   "blend_home": 0.7137,
-   "best_home": -375,
+   "away_goalie_gsax": 0.231,
+   "away_goalie_swap": 0.105,
+   "market_home": 0.0288,
+   "blend_home": 0.2063,
+   "best_home": 3300,
    "best_home_book": "BetMGM",
-   "best_away": 350,
-   "best_away_book": "DraftKings",
-   "ev_home": -0.096,
-   "ev_away": 0.2885,
+   "best_away": -10000,
+   "best_away_book": "BetMGM",
+   "ev_home": 6.0142,
+   "ev_away": -0.1984,
    "total": {
-    "expected": 6.63,
+    "expected": 6.37,
     "pick": null,
-    "line": 10.5,
-    "model_over": 0.055,
-    "market_over": 0.5915,
-    "blend_over": 0.4037,
+    "line": 12.5,
+    "model_over": 0.0089,
+    "market_over": 0.5941,
+    "blend_over": 0.3893,
     "push": 0.0,
-    "best_over": -160,
+    "best_over": -167,
+    "best_over_book": "MyBookie.ag",
+    "best_under": 135,
+    "best_under_book": "DraftKings",
+    "ev_over": -0.3777,
+    "ev_under": 0.4352
+   }
+  },
+  {
+   "game_id": 2026020469,
+   "time": "6:00 PM",
+   "home": "OTT",
+   "away": "TBL",
+   "state": "FUT",
+   "home_streak": -1,
+   "away_streak": 2,
+   "model_home": 0.4813,
+   "pick": {
+    "team": "TBL",
+    "side": "away",
+    "odds": 140,
+    "ev": 0.1131,
+    "stake": 2.0
+   },
+   "home_goalie": "Linus Ullmark",
+   "home_goalie_status": "Confirmed",
+   "home_goalie_gsax": 0.082,
+   "home_goalie_swap": 0.146,
+   "away_goalie": "Andrei Vasilevskiy",
+   "away_goalie_status": "Reported",
+   "away_goalie_gsax": 0.171,
+   "away_goalie_swap": 0.03,
+   "market_home": 0.5912,
+   "blend_home": 0.5362,
+   "best_home": -157,
+   "best_home_book": "BetRivers",
+   "best_away": 140,
+   "best_away_book": "LowVig.ag",
+   "ev_home": -0.1222,
+   "ev_away": 0.1131,
+   "total": {
+    "expected": 5.95,
+    "pick": null,
+    "line": 5.5,
+    "model_over": 0.5336,
+    "market_over": 0.4807,
+    "blend_over": 0.4992,
+    "push": 0.0,
+    "best_over": 101,
+    "best_over_book": "LowVig.ag",
+    "best_under": -115,
+    "best_under_book": "BetRivers",
+    "ev_over": 0.0035,
+    "ev_under": -0.0638
+   }
+  },
+  {
+   "game_id": 2026020470,
+   "time": "6:00 PM",
+   "home": "NYR",
+   "away": "COL",
+   "state": "FUT",
+   "home_streak": 1,
+   "away_streak": 6,
+   "model_home": 0.4069,
+   "pick": null,
+   "home_goalie": "Joonas Korpisalo",
+   "home_goalie_status": "Confirmed",
+   "home_goalie_gsax": -0.073,
+   "home_goalie_swap": -0.169,
+   "away_goalie": "Scott Wedgewood",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.043,
+   "away_goalie_swap": -0.007,
+   "market_home": 0.4128,
+   "blend_home": 0.4099,
+   "best_home": 138,
+   "best_home_book": "BetOnline.ag",
+   "best_away": -152,
+   "best_away_book": "BetRivers",
+   "ev_home": -0.0245,
+   "ev_away": -0.0216,
+   "total": {
+    "expected": 6.29,
+    "pick": null,
+    "line": 6.0,
+    "model_over": 0.5228,
+    "market_over": 0.5088,
+    "blend_over": 0.5137,
+    "push": 0.121,
+    "best_over": -111,
+    "best_over_book": "BetOnline.ag",
+    "best_under": -103,
+    "best_under_book": "Bovada",
+    "ev_over": -0.0207,
+    "ev_under": -0.0365
+   }
+  },
+  {
+   "game_id": 2026020471,
+   "time": "6:00 PM",
+   "home": "CAR",
+   "away": "TOR",
+   "state": "FUT",
+   "home_streak": -1,
+   "away_streak": -1,
+   "model_home": 0.7887,
+   "pick": null,
+   "home_goalie": "Brandon Bussi",
+   "home_goalie_status": "Likely",
+   "home_goalie_gsax": -0.039,
+   "home_goalie_swap": 0.013,
+   "away_goalie": "Anthony Stolarz",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.165,
+   "away_goalie_swap": 0.084,
+   "market_home": 0.7043,
+   "blend_home": 0.7465,
+   "best_home": -265,
+   "best_home_book": "LowVig.ag",
+   "best_away": 235,
+   "best_away_book": "BetRivers",
+   "ev_home": 0.0282,
+   "ev_away": -0.1507,
+   "total": {
+    "expected": 6.22,
+    "pick": null,
+    "line": 6.5,
+    "model_over": 0.4592,
+    "market_over": 0.5,
+    "blend_over": 0.4857,
+    "push": 0.0,
+    "best_over": -108,
+    "best_over_book": "LowVig.ag",
+    "best_under": -108,
+    "best_under_book": "LowVig.ag",
+    "ev_over": -0.0645,
+    "ev_under": -0.0096
+   }
+  },
+  {
+   "game_id": 2026020472,
+   "time": "6:00 PM",
+   "home": "VGK",
+   "away": "WPG",
+   "state": "FUT",
+   "home_streak": 1,
+   "away_streak": -3,
+   "model_home": 0.6197,
+   "pick": null,
+   "home_goalie": "Carter Hart",
+   "home_goalie_status": "Reported",
+   "home_goalie_gsax": -0.104,
+   "home_goalie_swap": 0.029,
+   "away_goalie": "Stuart Skinner",
+   "away_goalie_status": "Reported",
+   "away_goalie_gsax": -0.023,
+   "away_goalie_swap": -0.011,
+   "market_home": 0.5912,
+   "blend_home": 0.6055,
+   "best_home": -155,
+   "best_home_book": "BetUS",
+   "best_away": 145,
+   "best_away_book": "BetRivers",
+   "ev_home": -0.0039,
+   "ev_away": -0.0334,
+   "total": {
+    "expected": 6.45,
+    "pick": null,
+    "line": 6.5,
+    "model_over": 0.4952,
+    "market_over": 0.4892,
+    "blend_over": 0.4913,
+    "push": 0.0,
+    "best_over": 100,
+    "best_over_book": "BetMGM",
+    "best_under": -110,
+    "best_under_book": "BetUS",
+    "ev_over": -0.0175,
+    "ev_under": -0.0288
+   }
+  },
+  {
+   "game_id": 2026020473,
+   "time": "7:00 PM",
+   "home": "MIN",
+   "away": "PHI",
+   "state": "FUT",
+   "home_streak": 2,
+   "away_streak": -3,
+   "model_home": 0.7052,
+   "pick": null,
+   "home_goalie": "Filip Gustavsson",
+   "home_goalie_status": "Likely",
+   "home_goalie_gsax": -0.052,
+   "home_goalie_swap": -0.138,
+   "away_goalie": "Joseph Woll",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": -0.023,
+   "away_goalie_swap": -0.036,
+   "market_home": 0.6369,
+   "blend_home": 0.6711,
+   "best_home": -189,
+   "best_home_book": "LowVig.ag",
+   "best_away": 180,
+   "best_away_book": "BetRivers",
+   "ev_home": 0.0261,
+   "ev_away": -0.079,
+   "total": {
+    "expected": 6.08,
+    "pick": null,
+    "line": 6.0,
+    "model_over": 0.5006,
+    "market_over": 0.5,
+    "blend_over": 0.5002,
+    "push": 0.125,
+    "best_over": -108,
+    "best_over_book": "LowVig.ag",
+    "best_under": -108,
+    "best_under_book": "LowVig.ag",
+    "ev_over": -0.032,
+    "ev_under": -0.0328
+   }
+  },
+  {
+   "game_id": 2026020474,
+   "time": "9:00 PM",
+   "home": "LAK",
+   "away": "UTA",
+   "state": "FUT",
+   "home_streak": -1,
+   "away_streak": -1,
+   "model_home": 0.4476,
+   "pick": {
+    "team": "UTA",
+    "side": "away",
+    "odds": -101,
+    "ev": 0.0461,
+    "stake": 1.2
+   },
+   "home_goalie": "Anton Forsberg",
+   "home_goalie_status": "Confirmed",
+   "home_goalie_gsax": 0.041,
+   "home_goalie_swap": 0.129,
+   "away_goalie": "Karel Vejmelka",
+   "away_goalie_status": "Reported",
+   "away_goalie_gsax": -0.148,
+   "away_goalie_swap": 0.032,
+   "market_home": 0.5011,
+   "blend_home": 0.4743,
+   "best_home": -108,
+   "best_home_book": "Bovada",
+   "best_away": -101,
+   "best_away_book": "LowVig.ag",
+   "ev_home": -0.0864,
+   "ev_away": 0.0461,
+   "total": {
+    "expected": 6.31,
+    "pick": null,
+    "line": 6.5,
+    "model_over": 0.4744,
+    "market_over": 0.4821,
+    "blend_over": 0.4794,
+    "push": 0.0,
+    "best_over": 100,
     "best_over_book": "DraftKings",
-    "best_under": 140,
+    "best_under": -115,
+    "best_under_book": "BetUS",
+    "ev_over": -0.0411,
+    "ev_under": -0.0268
+   }
+  },
+  {
+   "game_id": 2026020475,
+   "time": "9:00 PM",
+   "home": "VAN",
+   "away": "DAL",
+   "state": "FUT",
+   "home_streak": -6,
+   "away_streak": -1,
+   "model_home": 0.2107,
+   "pick": null,
+   "home_goalie": "Kevin Lankinen",
+   "home_goalie_status": "Reported",
+   "home_goalie_gsax": -0.352,
+   "home_goalie_swap": -0.128,
+   "away_goalie": "Jake Oettinger",
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.12,
+   "away_goalie_swap": 0.022,
+   "market_home": 0.2505,
+   "blend_home": 0.2306,
+   "best_home": 310,
+   "best_home_book": "BetRivers",
+   "best_away": -340,
+   "best_away_book": "BetOnline.ag",
+   "ev_home": -0.0545,
+   "ev_away": -0.0043,
+   "total": {
+    "expected": 6.53,
+    "pick": null,
+    "line": 6.5,
+    "model_over": 0.5328,
+    "market_over": 0.4736,
+    "blend_over": 0.4943,
+    "push": 0.0,
+    "best_over": 110,
+    "best_over_book": "BetRivers",
+    "best_under": -120,
     "best_under_book": "BetMGM",
-    "ev_over": -0.3439,
-    "ev_under": 0.431
+    "ev_over": 0.0381,
+    "ev_under": -0.0729
    }
   }
  ],
  "record": {
   "bets": 73,
-  "pending": 0,
+  "pending": 2,
   "wins": 39,
   "pushes": 0,
   "losses": 34,
@@ -171,7 +498,7 @@
  "record_by_market": {
   "all": {
    "bets": 73,
-   "pending": 0,
+   "pending": 2,
    "wins": 39,
    "pushes": 0,
    "losses": 34,
@@ -184,7 +511,7 @@
   },
   "moneyline": {
    "bets": 70,
-   "pending": 0,
+   "pending": 2,
    "wins": 37,
    "pushes": 0,
    "losses": 33,
@@ -210,6 +537,52 @@
   }
  },
  "bets": [
+  {
+   "logged_at": "2026-12-05 16:30",
+   "date": "2026-12-05",
+   "game_id": 2026020474,
+   "matchup": "UTA @ LAK",
+   "market": "ML",
+   "line": null,
+   "pick": "UTA",
+   "side": "away",
+   "book": "LowVig.ag",
+   "odds": -101,
+   "model_prob": 0.5524,
+   "market_prob": 0.4989,
+   "prob": 0.5257,
+   "ev": 0.0461,
+   "stake": 1.2,
+   "goalies": "Karel Vejmelka (Reported) @ Anton Forsberg (Confirmed)",
+   "close_fair": 0.4989,
+   "clv": -0.0071,
+   "clv_at": "2026-12-05 16:30",
+   "result": null,
+   "profit": null
+  },
+  {
+   "logged_at": "2026-12-05 16:30",
+   "date": "2026-12-05",
+   "game_id": 2026020469,
+   "matchup": "TBL @ OTT",
+   "market": "ML",
+   "line": null,
+   "pick": "TBL",
+   "side": "away",
+   "book": "LowVig.ag",
+   "odds": 140,
+   "model_prob": 0.5187,
+   "market_prob": 0.4088,
+   "prob": 0.4638,
+   "ev": 0.1131,
+   "stake": 2.0,
+   "goalies": "Andrei Vasilevskiy (Reported) @ Linus Ullmark (Confirmed)",
+   "close_fair": 0.4088,
+   "clv": -0.0189,
+   "clv_at": "2026-12-05 16:30",
+   "result": null,
+   "profit": null
+  },
   {
    "logged_at": "2026-12-03 11:34",
    "date": "2026-12-03",
@@ -1543,52 +1916,6 @@
    "clv_at": null,
    "result": "L",
    "profit": -2.0
-  },
-  {
-   "logged_at": "2026-10-29 11:37",
-   "date": "2026-10-29",
-   "game_id": 2026020209,
-   "matchup": "MTL @ DAL",
-   "market": "ML",
-   "line": null,
-   "pick": "MTL",
-   "side": "away",
-   "book": "BetOnline.ag",
-   "odds": 145,
-   "model_prob": 0.4473,
-   "market_prob": 0.3989,
-   "prob": 0.4231,
-   "ev": 0.0366,
-   "stake": 0.6,
-   "goalies": "Jakub Dobes (Confirmed) @ Jake Oettinger (Confirmed)",
-   "close_fair": 0.388,
-   "clv": -0.0495,
-   "clv_at": null,
-   "result": "W",
-   "profit": 0.87
-  },
-  {
-   "logged_at": "2026-10-29 11:37",
-   "date": "2026-10-29",
-   "game_id": 2026020208,
-   "matchup": "WSH @ NSH",
-   "market": "ML",
-   "line": null,
-   "pick": "NSH",
-   "side": "home",
-   "book": "MyBookie.ag",
-   "odds": -105,
-   "model_prob": 0.5678,
-   "market_prob": 0.5,
-   "prob": 0.5339,
-   "ev": 0.0423,
-   "stake": 1.1,
-   "goalies": "Charlie Lindgren (Reported) @ Juuse Saros (Confirmed)",
-   "close_fair": 0.5043,
-   "clv": -0.0154,
-   "clv_at": null,
-   "result": "L",
-   "profit": -1.1
   }
  ],
  "backtest": {
@@ -1607,9 +1934,9 @@
    "goalie_swap_diff"
   ],
   "overall": {
-   "log_loss": 0.6663,
-   "brier": 0.237,
-   "accuracy": 0.5871
+   "log_loss": 0.6662,
+   "brier": 0.2369,
+   "accuracy": 0.5873
   },
   "baselines": {
    "always_home_rate": {
@@ -1618,19 +1945,19 @@
     "accuracy": 0.5338
    },
    "elo_only": {
-    "log_loss": 0.6723,
+    "log_loss": 0.6722,
     "brier": 0.2398,
-    "accuracy": 0.5809
+    "accuracy": 0.581
    }
   },
   "goalie_effect": {
    "log_loss_without": 0.6661,
-   "log_loss_with": 0.6663,
+   "log_loss_with": 0.6662,
    "helps": false
   },
   "streak_effect": {
-   "log_loss_without_streaks": 0.6663,
-   "log_loss_with_streaks": 0.6663,
+   "log_loss_without_streaks": 0.6662,
+   "log_loss_with_streaks": 0.6662,
    "helps": false
   },
   "per_season": [
@@ -1664,10 +1991,10 @@
    },
    {
     "season": "2026-27",
-    "games": 461,
-    "log_loss": 0.6563,
-    "brier": 0.2319,
-    "accuracy": 0.6161
+    "games": 466,
+    "log_loss": 0.6552,
+    "brier": 0.2314,
+    "accuracy": 0.618
    }
   ],
   "calibration": [
@@ -1683,8 +2010,8 @@
    },
    {
     "predicted": 0.358,
-    "actual": 0.393,
-    "games": 659
+    "actual": 0.392,
+    "games": 660
    },
    {
     "predicted": 0.453,
@@ -1694,12 +2021,12 @@
    {
     "predicted": 0.55,
     "actual": 0.527,
-    "games": 1773
+    "games": 1775
    },
    {
     "predicted": 0.646,
     "actual": 0.629,
-    "games": 1236
+    "games": 1238
    },
    {
     "predicted": 0.741,
@@ -1715,51 +2042,51 @@
   "importance": [
    {
     "feature": "elo_diff",
-    "weight": 0.266
+    "weight": 0.268
    },
    {
     "feature": "xg_season_diff",
-    "weight": 0.2364
+    "weight": 0.2347
    },
    {
     "feature": "away_b2b",
-    "weight": 0.1217
+    "weight": 0.121
    },
    {
     "feature": "xg5_l10_diff",
-    "weight": 0.1053
+    "weight": 0.1064
    },
    {
     "feature": "win_l10_diff",
-    "weight": -0.0827
+    "weight": -0.0853
    },
    {
     "feature": "home_b2b",
-    "weight": -0.0714
+    "weight": -0.0709
    },
    {
     "feature": "rest_diff",
-    "weight": 0.0378
+    "weight": 0.039
    },
    {
     "feature": "gd_l10_diff",
-    "weight": -0.0249
+    "weight": -0.0242
    },
    {
     "feature": "goalie_swap_diff",
-    "weight": 0.0225
+    "weight": 0.0222
    },
    {
     "feature": "gd_season_diff",
-    "weight": 0.0165
+    "weight": 0.0166
    },
    {
     "feature": "streak_diff",
-    "weight": 0.008
+    "weight": 0.0082
    },
    {
     "feature": "xg_l10_diff",
-    "weight": -0.0073
+    "weight": -0.0069
    }
   ],
   "note": "This measures prediction quality, not betting ROI. Free historical odds aren't available, so real ROI and closing line value are tracked going forward in the bet log."
@@ -1782,7 +2109,7 @@
    "away_xgf",
    "away_xga"
   ],
-  "games": 6053,
+  "games": 6058,
   "avg_total": 6.23,
   "lines": {
    "5.5": {
@@ -1792,28 +2119,28 @@
     "calibration": [
      {
       "predicted": 0.526,
-      "actual": 0.516,
-      "games": 1211
+      "actual": 0.517,
+      "games": 1212
      },
      {
       "predicted": 0.567,
       "actual": 0.565,
-      "games": 1210
+      "games": 1211
      },
      {
       "predicted": 0.592,
-      "actual": 0.558,
-      "games": 1211
+      "actual": 0.559,
+      "games": 1212
      },
      {
       "predicted": 0.62,
       "actual": 0.592,
-      "games": 1210
+      "games": 1211
      },
      {
       "predicted": 0.665,
       "actual": 0.623,
-      "games": 1211
+      "games": 1212
      }
     ]
    },
@@ -1824,28 +2151,28 @@
     "calibration": [
      {
       "predicted": 0.41,
-      "actual": 0.415,
-      "games": 1211
+      "actual": 0.414,
+      "games": 1212
      },
      {
       "predicted": 0.451,
       "actual": 0.436,
-      "games": 1210
+      "games": 1211
      },
      {
       "predicted": 0.478,
-      "actual": 0.461,
-      "games": 1211
+      "actual": 0.46,
+      "games": 1212
      },
      {
       "predicted": 0.51,
-      "actual": 0.477,
-      "games": 1210
+      "actual": 0.476,
+      "games": 1211
      },
      {
       "predicted": 0.573,
-      "actual": 0.501,
-      "games": 1211
+      "actual": 0.502,
+      "games": 1212
      }
     ]
    }

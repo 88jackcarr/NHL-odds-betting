@@ -72,3 +72,5 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-03 11:34,2026-12-03,2026020450,COL @ DET,ML,,COL,away,BetOnline.ag,-133,0.6411,0.5635,0.6023,0.0551,1.8,Scott Wedgewood (Confirmed) @ Daniil Tarasov (Confirmed),0.5552,-0.0273,2026-12-03 16:08,W,1.353
 2026-12-03 11:34,2026-12-03,2026020451,SJS @ NYR,ML,,NYR,home,BetOnline.ag,-165,0.6811,0.6092,0.6452,0.0362,1.5,Alex Nedeljkovic (Confirmed) @ Dylan Garand (Confirmed),0.604,-0.0299,2026-12-03 16:08,W,0.909
 2026-12-03 11:34,2026-12-03,2026020457,DAL @ SEA,ML,,SEA,home,FanDuel,172,0.4103,0.3582,0.3843,0.0453,0.7,Jake Oettinger (Reported) @ Joey Daccord (Reported),0.3419,-0.0701,2026-12-03 16:08,W,1.204
+2026-12-05 16:30,2026-12-05,2026020469,TBL @ OTT,ML,,TBL,away,LowVig.ag,140,0.5187,0.4088,0.4638,0.1131,2.0,Andrei Vasilevskiy (Reported) @ Linus Ullmark (Confirmed),0.4088,-0.0189,2026-12-05 16:30,,
+2026-12-05 16:30,2026-12-05,2026020474,UTA @ LAK,ML,,UTA,away,LowVig.ag,-101,0.5524,0.4989,0.5257,0.0461,1.2,Karel Vejmelka (Reported) @ Anton Forsberg (Confirmed),0.4989,-0.0071,2026-12-05 16:30,,
