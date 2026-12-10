@@ -1,18 +1,16 @@
 {
- "updated": "Thu Dec 10, 4:09 AM CT",
+ "updated": "Thu Dec 10, 5:18 AM CT",
  "run": "close",
  "date": "2026-12-10",
  "has_odds": true,
  "diagnostics": [
-  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
-  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020495).",
-  "xG: used saved data for 1 teams (NYI).",
+  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020495).",
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 22 teams.",
   "Odds: loaded 11 NHL games with prices (11 listed by the API), 11 with over/under lines."
  ],
- "odds_credits_left": "406",
+ "odds_credits_left": "404",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -84,14 +82,14 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": -0.245,
    "away_goalie_swap": -0.078,
-   "market_home": 0.5934,
-   "blend_home": 0.6091,
+   "market_home": 0.5923,
+   "blend_home": 0.6086,
    "best_home": -158,
    "best_home_book": "LowVig.ag",
    "best_away": 139,
    "best_away_book": "LowVig.ag",
-   "ev_home": -0.0054,
-   "ev_away": -0.0658,
+   "ev_home": -0.0062,
+   "ev_away": -0.0645,
    "total": {
     "expected": 6.54,
     "pick": null,
@@ -100,11 +98,11 @@
     "market_over": 0.5526,
     "blend_over": 0.5383,
     "push": 0.0,
-    "best_over": -124,
+    "best_over": -125,
     "best_over_book": "BetRivers",
     "best_under": 124,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0277,
+    "ev_over": -0.0311,
     "ev_under": 0.0343
    }
   },
@@ -139,15 +137,15 @@
     "pick": null,
     "line": 5.5,
     "model_over": 0.5593,
-    "market_over": 0.5258,
-    "blend_over": 0.5375,
+    "market_over": 0.5236,
+    "blend_over": 0.5361,
     "push": 0.0,
     "best_over": -120,
     "best_over_book": "Bovada",
     "best_under": 105,
     "best_under_book": "DraftKings",
-    "ev_over": -0.0146,
-    "ev_under": -0.0519
+    "ev_over": -0.0172,
+    "ev_under": -0.049
    }
   },
   {
@@ -181,15 +179,15 @@
     "pick": null,
     "line": 6.0,
     "model_over": 0.5218,
-    "market_over": 0.4846,
-    "blend_over": 0.4976,
+    "market_over": 0.4844,
+    "blend_over": 0.4975,
     "push": 0.11,
-    "best_over": -101,
-    "best_over_book": "LowVig.ag",
+    "best_over": 100,
+    "best_over_book": "Bovada",
     "best_under": -115,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0086,
-    "ev_under": -0.0541
+    "ev_over": -0.0045,
+    "ev_under": -0.0539
    }
   },
   {
@@ -277,15 +275,15 @@
     "pick": null,
     "line": 6.0,
     "model_over": 0.5127,
-    "market_over": 0.5022,
-    "blend_over": 0.5058,
+    "market_over": 0.5,
+    "blend_over": 0.5044,
     "push": 0.107,
-    "best_over": -109,
-    "best_over_book": "MyBookie.ag",
-    "best_under": -105,
+    "best_over": -108,
+    "best_over_book": "LowVig.ag",
+    "best_under": -108,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0269,
-    "ev_under": -0.0315
+    "ev_over": -0.0254,
+    "ev_under": -0.0407
    }
   },
   {
@@ -438,28 +436,28 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": -0.069,
    "away_goalie_swap": -0.077,
-   "market_home": 0.3325,
-   "blend_home": 0.3129,
+   "market_home": 0.3258,
+   "blend_home": 0.3095,
    "best_home": 205,
    "best_home_book": "Bovada",
-   "best_away": -215,
-   "best_away_book": "LowVig.ag",
-   "ev_home": -0.0458,
-   "ev_away": 0.0067,
+   "best_away": -225,
+   "best_away_book": "BetUS",
+   "ev_home": -0.056,
+   "ev_away": -0.0026,
    "total": {
     "expected": 6.61,
     "pick": null,
     "line": 6.5,
     "model_over": 0.5376,
-    "market_over": 0.4968,
-    "blend_over": 0.5111,
+    "market_over": 0.4933,
+    "blend_over": 0.5088,
     "push": 0.0,
-    "best_over": -106,
-    "best_over_book": "FanDuel",
-    "best_under": -108,
-    "best_under_book": "LowVig.ag",
-    "ev_over": -0.0068,
-    "ev_under": -0.0583
+    "best_over": -105,
+    "best_over_book": "LowVig.ag",
+    "best_under": -110,
+    "best_under_book": "BetUS",
+    "ev_over": -0.0066,
+    "ev_under": -0.0623
    }
   },
   {
@@ -496,11 +494,11 @@
     "market_over": 0.5309,
     "blend_over": 0.5378,
     "push": 0.0,
-    "best_over": -114,
+    "best_over": -112,
     "best_over_book": "BetRivers",
     "best_under": 109,
     "best_under_book": "LowVig.ag",
-    "ev_over": 0.0095,
+    "ev_over": 0.0179,
     "ev_under": -0.034
    }
   }
@@ -579,7 +577,7 @@
    "goalies": "Jesper Wallstedt (Reported) @ Cam Talbot (Reported)",
    "close_fair": 0.5798,
    "clv": -0.0336,
-   "clv_at": "2026-12-10 04:09",
+   "clv_at": "2026-12-10 05:18",
    "result": null,
    "profit": null
   },
@@ -602,7 +600,7 @@
    "goalies": "Dustin Wolf (Reported) @ Ilya Sorokin (Reported)",
    "close_fair": 0.3908,
    "clv": -0.0231,
-   "clv_at": "2026-12-10 04:09",
+   "clv_at": "2026-12-10 05:18",
    "result": null,
    "profit": null
   },
@@ -625,7 +623,7 @@
    "goalies": "Sergei Murashov (Reported) @ Jacob Markstrom (Reported)",
    "close_fair": 0.3836,
    "clv": -0.0181,
-   "clv_at": "2026-12-10 04:09",
+   "clv_at": "2026-12-10 05:18",
    "result": null,
    "profit": null
   },
