@@ -75,6 +75,6 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-05 16:30,2026-12-05,2026020469,TBL @ OTT,ML,,TBL,away,LowVig.ag,140,0.5187,0.4088,0.4638,0.1131,2.0,Andrei Vasilevskiy (Reported) @ Linus Ullmark (Confirmed),0.4088,-0.0189,2026-12-05 16:30,L,-2.0
 2026-12-05 16:30,2026-12-05,2026020474,UTA @ LAK,ML,,UTA,away,LowVig.ag,-101,0.5524,0.4989,0.5257,0.0461,1.2,Karel Vejmelka (Reported) @ Anton Forsberg (Confirmed),0.5,-0.005,2026-12-05 20:58,L,-1.2
 2026-12-06 16:08,2026-12-06,2026020481,BUF @ SEA,ML,,SEA,home,BetOnline.ag,146,0.4395,0.3982,0.4189,0.0305,0.5,Ukko-Pekka Luukkonen (Reported) @ Joey Daccord (Reported),0.4027,-0.0093,2026-12-06 19:06,W,0.73
-2026-12-09 23:59,2026-12-10,2026020503,PIT @ FLA,ML,,PIT,away,LowVig.ag,156,0.445,0.3836,0.4143,0.0605,1.0,Sergei Murashov (Reported) @ Jacob Markstrom (Reported),0.3836,-0.0181,2026-12-09 23:59,,
-2026-12-09 23:59,2026-12-10,2026020504,CGY @ NYI,ML,,CGY,away,LowVig.ag,150,0.4347,0.3908,0.4127,0.0319,0.5,Dustin Wolf (Reported) @ Ilya Sorokin (Reported),0.3908,-0.0231,2026-12-09 23:59,,
-2026-12-09 23:59,2026-12-10,2026020505,MIN @ CBJ,ML,,MIN,away,BetRivers,-150,0.6637,0.5798,0.6218,0.0363,1.4,Jesper Wallstedt (Reported) @ Cam Talbot (Reported),0.5798,-0.0336,2026-12-09 23:59,,
+2026-12-09 23:59,2026-12-10,2026020503,PIT @ FLA,ML,,PIT,away,LowVig.ag,156,0.445,0.3836,0.4143,0.0605,1.0,Sergei Murashov (Reported) @ Jacob Markstrom (Reported),0.3836,-0.0181,2026-12-10 02:10,,
+2026-12-09 23:59,2026-12-10,2026020504,CGY @ NYI,ML,,CGY,away,LowVig.ag,150,0.4347,0.3908,0.4127,0.0319,0.5,Dustin Wolf (Reported) @ Ilya Sorokin (Reported),0.3908,-0.0231,2026-12-10 02:10,,
+2026-12-09 23:59,2026-12-10,2026020505,MIN @ CBJ,ML,,MIN,away,BetRivers,-150,0.6637,0.5798,0.6218,0.0363,1.4,Jesper Wallstedt (Reported) @ Cam Talbot (Reported),0.5776,-0.0373,2026-12-10 02:10,,
