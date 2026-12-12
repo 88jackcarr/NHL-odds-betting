@@ -79,6 +79,6 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-09 23:59,2026-12-10,2026020504,CGY @ NYI,ML,,CGY,away,LowVig.ag,150,0.4347,0.3908,0.4127,0.0319,0.5,Dustin Wolf (Reported) @ Ilya Sorokin (Reported),0.3908,-0.0231,2026-12-10 05:18,W,0.75
 2026-12-09 23:59,2026-12-10,2026020505,MIN @ CBJ,ML,,MIN,away,BetRivers,-150,0.6637,0.5798,0.6218,0.0363,1.4,Jesper Wallstedt (Reported) @ Cam Talbot (Reported),0.5798,-0.0336,2026-12-10 05:18,L,-1.4
 2026-12-11 01:50,2026-12-11,2026020512,NYI @ CAR,ML,,CAR,home,LowVig.ag,-390,0.8659,0.7737,0.8198,0.03,2.0,Semyon Varlamov (Likely) @ Brandon Bussi (Reported),0.7694,-0.0333,2026-12-11 06:02,W,0.513
-2026-12-12 01:55,2026-12-12,2026020515,MTL @ CBJ,ML,,MTL,away,BetOnline.ag,-122,0.6077,0.5334,0.5705,0.0382,1.2,Jakub Dobes (Confirmed) @ Jet Greaves (Reported),0.5312,-0.0333,2026-12-12 04:04,,
-2026-12-12 01:55,2026-12-12,2026020516,PIT @ TBL,ML,,TBL,home,LowVig.ag,-148,0.6545,0.5785,0.6165,0.0331,1.2,Sergei Murashov (Reported) @ Andrei Vasilevskiy (Reported),0.5785,-0.0306,2026-12-12 04:04,,
-2026-12-12 01:55,2026-12-12,2026020525,VAN @ LAK,ML,,VAN,away,BetMGM,230,0.3383,0.3053,0.3218,0.0619,0.7,Leevi Merilainen (Reported) @ Darcy Kuemper (Reported),0.3042,0.004,2026-12-12 04:04,,
+2026-12-12 01:55,2026-12-12,2026020515,MTL @ CBJ,ML,,MTL,away,BetOnline.ag,-122,0.6077,0.5334,0.5705,0.0382,1.2,Jakub Dobes (Confirmed) @ Jet Greaves (Reported),0.5312,-0.0333,2026-12-12 04:41,,
+2026-12-12 01:55,2026-12-12,2026020516,PIT @ TBL,ML,,TBL,home,LowVig.ag,-148,0.6545,0.5785,0.6165,0.0331,1.2,Sergei Murashov (Reported) @ Andrei Vasilevskiy (Reported),0.5785,-0.0306,2026-12-12 04:41,,
+2026-12-12 01:55,2026-12-12,2026020525,VAN @ LAK,ML,,VAN,away,BetMGM,230,0.3383,0.3053,0.3218,0.0619,0.7,Leevi Merilainen (Reported) @ Darcy Kuemper (Reported),0.3042,0.004,2026-12-12 04:41,,

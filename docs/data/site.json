@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 12, 4:04 AM CT",
+ "updated": "Sat Dec 12, 4:41 AM CT",
  "run": "close",
  "date": "2026-12-12",
  "has_odds": true,
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 26 teams.",
   "Odds: loaded 13 NHL games with prices (13 listed by the API), 13 with over/under lines."
  ],
- "odds_credits_left": "390",
+ "odds_credits_left": "388",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -104,11 +104,11 @@
     "market_over": 0.5108,
     "blend_over": 0.4977,
     "push": 0.131,
-    "best_over": -112,
-    "best_over_book": "MyBookie.ag",
+    "best_over": -114,
+    "best_over_book": "BetOnline.ag",
     "best_under": -102,
     "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0503,
+    "ev_over": -0.057,
     "ev_under": -0.0046
    }
   },
@@ -149,15 +149,15 @@
     "pick": null,
     "line": 6.0,
     "model_over": 0.4954,
-    "market_over": 0.5325,
-    "blend_over": 0.5195,
+    "market_over": 0.5282,
+    "blend_over": 0.5168,
     "push": 0.107,
-    "best_over": -123,
-    "best_over_book": "LowVig.ag",
+    "best_over": -120,
+    "best_over_book": "BetMGM",
     "best_under": 107,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0519,
-    "ev_under": -0.0048
+    "ev_over": -0.047,
+    "ev_under": 0.0003
    }
   },
   {
@@ -236,11 +236,11 @@
     "market_over": 0.4712,
     "blend_over": 0.4523,
     "push": 0.236,
-    "best_over": 109,
+    "best_over": 108,
     "best_over_book": "MyBookie.ag",
     "best_under": -121,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0417,
+    "ev_over": -0.0452,
     "ev_under": 0.0002
    }
   },
@@ -317,15 +317,15 @@
     "pick": null,
     "line": 6.0,
     "model_over": 0.4772,
-    "market_over": 0.4821,
-    "blend_over": 0.4804,
+    "market_over": 0.4825,
+    "blend_over": 0.4807,
     "push": 0.125,
     "best_over": 100,
     "best_over_book": "BetOnline.ag",
     "best_under": -115,
     "best_under_book": "BetMGM",
-    "ev_over": -0.0343,
-    "ev_under": -0.0251
+    "ev_over": -0.0339,
+    "ev_under": -0.0254
    }
   },
   {
@@ -407,15 +407,15 @@
     "pick": null,
     "line": 6.5,
     "model_over": 0.5,
-    "market_over": 0.4813,
-    "blend_over": 0.4879,
+    "market_over": 0.4826,
+    "blend_over": 0.4887,
     "push": 0.0,
     "best_over": 100,
     "best_over_book": "DraftKings",
     "best_under": -115,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0243,
-    "ev_under": -0.0425
+    "ev_over": -0.0227,
+    "ev_under": -0.044
    }
   },
   {
@@ -438,12 +438,12 @@
    "away_goalie_swap": 0.208,
    "market_home": 0.6211,
    "blend_home": 0.6107,
-   "best_home": -174,
+   "best_home": -176,
    "best_home_book": "MyBookie.ag",
-   "best_away": 156,
-   "best_away_book": "BetOnline.ag",
-   "ev_home": -0.0383,
-   "ev_away": -0.0034,
+   "best_away": 158,
+   "best_away_book": "Bovada",
+   "ev_home": -0.0423,
+   "ev_away": 0.0044,
    "total": {
     "expected": 6.18,
     "pick": null,
@@ -478,14 +478,14 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": 0.183,
    "away_goalie_swap": 0.021,
-   "market_home": 0.5788,
-   "blend_home": 0.609,
+   "market_home": 0.5764,
+   "blend_home": 0.6078,
    "best_home": -147,
    "best_home_book": "Bovada",
    "best_away": 133,
    "best_away_book": "BetRivers",
-   "ev_home": 0.0233,
-   "ev_away": -0.089,
+   "ev_home": 0.0213,
+   "ev_away": -0.0862,
    "total": {
     "expected": 6.57,
     "pick": null,
@@ -581,15 +581,15 @@
     "pick": null,
     "line": 6.5,
     "model_over": 0.5121,
-    "market_over": 0.5032,
-    "blend_over": 0.5063,
+    "market_over": 0.5043,
+    "blend_over": 0.507,
     "push": 0.0,
     "best_over": -110,
     "best_over_book": "Bovada",
     "best_under": -104,
     "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0334,
-    "ev_under": -0.0316
+    "ev_over": -0.032,
+    "ev_under": -0.033
    }
   }
  ],
@@ -667,7 +667,7 @@
    "goalies": "Leevi Merilainen (Reported) @ Darcy Kuemper (Reported)",
    "close_fair": 0.3042,
    "clv": 0.004,
-   "clv_at": "2026-12-12 04:04",
+   "clv_at": "2026-12-12 04:41",
    "result": null,
    "profit": null
   },
@@ -690,7 +690,7 @@
    "goalies": "Sergei Murashov (Reported) @ Andrei Vasilevskiy (Reported)",
    "close_fair": 0.5785,
    "clv": -0.0306,
-   "clv_at": "2026-12-12 04:04",
+   "clv_at": "2026-12-12 04:41",
    "result": null,
    "profit": null
   },
@@ -713,7 +713,7 @@
    "goalies": "Jakub Dobes (Confirmed) @ Jet Greaves (Reported)",
    "close_fair": 0.5312,
    "clv": -0.0333,
-   "clv_at": "2026-12-12 04:04",
+   "clv_at": "2026-12-12 04:41",
    "result": null,
    "profit": null
   },
