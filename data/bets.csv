@@ -82,5 +82,5 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-12 01:55,2026-12-12,2026020515,MTL @ CBJ,ML,,MTL,away,BetOnline.ag,-122,0.6077,0.5334,0.5705,0.0382,1.2,Jakub Dobes (Confirmed) @ Jet Greaves (Reported),0.5312,-0.0333,2026-12-12 06:20,W,0.984
 2026-12-12 01:55,2026-12-12,2026020516,PIT @ TBL,ML,,TBL,home,LowVig.ag,-148,0.6545,0.5785,0.6165,0.0331,1.2,Sergei Murashov (Reported) @ Andrei Vasilevskiy (Reported),0.5785,-0.0306,2026-12-12 06:20,L,-1.2
 2026-12-12 01:55,2026-12-12,2026020525,VAN @ LAK,ML,,VAN,away,BetMGM,230,0.3383,0.3053,0.3218,0.0619,0.7,Leevi Merilainen (Reported) @ Darcy Kuemper (Reported),0.3042,0.004,2026-12-12 06:20,W,1.61
-2026-12-13 00:08,2026-12-13,2026020528,CBJ @ NYR,ML,,NYR,home,LowVig.ag,-137,0.6759,0.5609,0.6184,0.0698,2.0,Cam Talbot (Reported) @ Joonas Korpisalo (Reported),0.5609,-0.0296,2026-12-13 00:08,,
-2026-12-13 00:08,2026-12-13,2026020530,TBL @ STL,ML,,TBL,away,FanDuel,-122,0.5994,0.5426,0.571,0.039,1.2,Andrei Vasilevskiy (Reported) @ Joel Hofer (Reported),0.5426,-0.0127,2026-12-13 00:08,,
+2026-12-13 00:08,2026-12-13,2026020528,CBJ @ NYR,ML,,NYR,home,LowVig.ag,-137,0.6759,0.5609,0.6184,0.0698,2.0,Cam Talbot (Reported) @ Joonas Korpisalo (Reported),0.5609,-0.0296,2026-12-13 01:55,,
+2026-12-13 00:08,2026-12-13,2026020530,TBL @ STL,ML,,TBL,away,FanDuel,-122,0.5994,0.5426,0.571,0.039,1.2,Andrei Vasilevskiy (Reported) @ Joel Hofer (Reported),0.5427,-0.0124,2026-12-13 01:55,,
