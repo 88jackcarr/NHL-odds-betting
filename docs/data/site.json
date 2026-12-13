@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 13, 1:55 AM CT",
+ "updated": "Sun Dec 13, 2:49 AM CT",
  "run": "close",
  "date": "2026-12-13",
  "has_odds": true,
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 8 teams.",
   "Odds: loaded 4 NHL games with prices (4 listed by the API), 4 with over/under lines."
  ],
- "odds_credits_left": "380",
+ "odds_credits_left": "378",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -44,24 +44,24 @@
    "blend_home": 0.7946,
    "best_home": -375,
    "best_home_book": "LowVig.ag",
-   "best_away": 325,
-   "best_away_book": "Bovada",
+   "best_away": 320,
+   "best_away_book": "BetRivers",
    "ev_home": 0.0065,
-   "ev_away": -0.1271,
+   "ev_away": -0.1373,
    "total": {
     "expected": 6.45,
     "pick": null,
     "line": 6.5,
     "model_over": 0.4936,
-    "market_over": 0.4809,
-    "blend_over": 0.4853,
+    "market_over": 0.4807,
+    "blend_over": 0.4852,
     "push": 0.0,
     "best_over": 102,
     "best_over_book": "DraftKings",
     "best_under": -115,
     "best_under_book": "Bovada",
-    "ev_over": -0.0197,
-    "ev_under": -0.0378
+    "ev_over": -0.0198,
+    "ev_under": -0.0376
    }
   },
   {
@@ -77,7 +77,7 @@
     "team": "NYR",
     "side": "home",
     "odds": -137,
-    "ev": 0.0698,
+    "ev": 0.0708,
     "stake": 2.0
    },
    "home_goalie": "Joonas Korpisalo",
@@ -88,14 +88,14 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": -0.008,
    "away_goalie_swap": -0.063,
-   "market_home": 0.5609,
-   "blend_home": 0.6184,
+   "market_home": 0.562,
+   "blend_home": 0.619,
    "best_home": -137,
    "best_home_book": "LowVig.ag",
-   "best_away": 122,
-   "best_away_book": "Bovada",
-   "ev_home": 0.0698,
-   "ev_away": -0.1529,
+   "best_away": 121,
+   "best_away_book": "LowVig.ag",
+   "ev_home": 0.0708,
+   "ev_away": -0.1579,
    "total": {
     "expected": 6.3,
     "pick": null,
@@ -167,7 +167,7 @@
     "team": "TBL",
     "side": "away",
     "odds": -122,
-    "ev": 0.0391,
+    "ev": 0.041,
     "stake": 1.2
    },
    "home_goalie": "Joel Hofer",
@@ -178,14 +178,14 @@
    "away_goalie_status": "Reported",
    "away_goalie_gsax": 0.161,
    "away_goalie_swap": 0.01,
-   "market_home": 0.4573,
-   "blend_home": 0.4289,
+   "market_home": 0.4553,
+   "blend_home": 0.4279,
    "best_home": 116,
    "best_home_book": "LowVig.ag",
    "best_away": -122,
    "best_away_book": "FanDuel",
-   "ev_home": -0.0735,
-   "ev_away": 0.0391,
+   "ev_home": -0.0757,
+   "ev_away": 0.041,
    "total": {
     "expected": 5.87,
     "pick": null,
@@ -212,9 +212,9 @@
   "units_staked": 105.1,
   "units_profit": -2.11,
   "roi": -0.0201,
-  "avg_clv": -0.0214,
-  "beat_close_pct": 0.154,
-  "clv_bets": 39
+  "avg_clv": -0.0213,
+  "beat_close_pct": 0.146,
+  "clv_bets": 41
  },
  "record_by_market": {
   "all": {
@@ -226,9 +226,9 @@
    "units_staked": 105.1,
    "units_profit": -2.11,
    "roi": -0.0201,
-   "avg_clv": -0.0214,
-   "beat_close_pct": 0.154,
-   "clv_bets": 39
+   "avg_clv": -0.0213,
+   "beat_close_pct": 0.146,
+   "clv_bets": 41
   },
   "moneyline": {
    "bets": 80,
@@ -239,9 +239,9 @@
    "units_staked": 101.6,
    "units_profit": -3.2,
    "roi": -0.0315,
-   "avg_clv": -0.0214,
-   "beat_close_pct": 0.154,
-   "clv_bets": 39
+   "avg_clv": -0.0213,
+   "beat_close_pct": 0.146,
+   "clv_bets": 41
   },
   "totals": {
    "bets": 3,
@@ -275,9 +275,9 @@
    "ev": 0.039,
    "stake": 1.2,
    "goalies": "Andrei Vasilevskiy (Reported) @ Joel Hofer (Reported)",
-   "close_fair": 0.5427,
-   "clv": -0.0124,
-   "clv_at": "2026-12-13 01:55",
+   "close_fair": 0.5447,
+   "clv": -0.0087,
+   "clv_at": "2026-12-13 02:49",
    "result": null,
    "profit": null
   },
@@ -298,9 +298,9 @@
    "ev": 0.0698,
    "stake": 2.0,
    "goalies": "Cam Talbot (Reported) @ Joonas Korpisalo (Reported)",
-   "close_fair": 0.5609,
-   "clv": -0.0296,
-   "clv_at": "2026-12-13 01:55",
+   "close_fair": 0.562,
+   "clv": -0.0277,
+   "clv_at": "2026-12-13 02:49",
    "result": null,
    "profit": null
   },
