@@ -1,16 +1,18 @@
 {
- "updated": "Mon Dec 14, 3:51 AM CT",
+ "updated": "Mon Dec 14, 4:45 AM CT",
  "run": "close",
  "date": "2026-12-14",
  "has_odds": true,
  "diagnostics": [
-  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020526).",
+  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
+  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020526).",
+  "xG: used saved data for 1 teams (NYI).",
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 10 teams.",
   "Odds: loaded 5 NHL games with prices (5 listed by the API), 5 with over/under lines."
  ],
- "odds_credits_left": "366",
+ "odds_credits_left": "364",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -98,24 +100,24 @@
    "blend_home": 0.4775,
    "best_home": 120,
    "best_home_book": "BetRivers",
-   "best_away": -134,
-   "best_away_book": "FanDuel",
+   "best_away": -135,
+   "best_away_book": "DraftKings",
    "ev_home": 0.0506,
-   "ev_away": -0.0877,
+   "ev_away": -0.0905,
    "total": {
     "expected": 6.27,
     "pick": null,
     "line": 5.5,
     "model_over": 0.578,
-    "market_over": 0.5325,
-    "blend_over": 0.5484,
+    "market_over": 0.5352,
+    "blend_over": 0.5502,
     "push": 0.0,
-    "best_over": -122,
-    "best_over_book": "FanDuel",
+    "best_over": -125,
+    "best_over_book": "DraftKings",
     "best_under": 110,
     "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0021,
-    "ev_under": -0.0517
+    "ev_over": -0.0096,
+    "ev_under": -0.0554
    }
   },
   {
@@ -152,11 +154,11 @@
     "market_over": 0.5154,
     "blend_over": 0.5022,
     "push": 0.114,
-    "best_over": -113,
+    "best_over": -114,
     "best_over_book": "MyBookie.ag",
     "best_under": -101,
     "best_under_book": "LowVig.ag",
-    "ev_over": -0.0473,
+    "ev_over": -0.0508,
     "ev_under": -0.0083
    }
   },
@@ -318,8 +320,8 @@
    "stake": 1.0,
    "goalies": "Jacob Markstrom (Reported) @ Joseph Woll (Reported)",
    "close_fair": 0.4436,
-   "clv": -0.0329,
-   "clv_at": "2026-12-14 03:51",
+   "clv": -0.033,
+   "clv_at": "2026-12-14 04:45",
    "result": null,
    "profit": null
   },
