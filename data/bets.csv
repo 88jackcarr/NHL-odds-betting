@@ -85,7 +85,7 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-13 00:08,2026-12-13,2026020528,CBJ @ NYR,ML,,NYR,home,LowVig.ag,-137,0.6759,0.5609,0.6184,0.0698,2.0,Cam Talbot (Reported) @ Joonas Korpisalo (Reported),0.562,-0.0277,2026-12-13 04:00,W,1.46
 2026-12-13 00:08,2026-12-13,2026020530,TBL @ STL,ML,,TBL,away,FanDuel,-122,0.5994,0.5426,0.571,0.039,1.2,Andrei Vasilevskiy (Reported) @ Joel Hofer (Reported),0.542,-0.0137,2026-12-13 04:00,W,0.984
 2026-12-13 23:57,2026-12-14,2026020532,FLA @ PHI,ML,,PHI,home,BetRivers,118,0.5115,0.4474,0.4794,0.0452,1.0,Jacob Markstrom (Reported) @ Joseph Woll (Reported),0.4436,-0.033,2026-12-14 04:45,W,1.18
-2026-12-15 06:18,2026-12-15,2026020536,FLA @ BOS,ML,,BOS,home,LowVig.ag,-107,0.5821,0.5,0.541,0.0467,1.2,Jacob Markstrom (Confirmed) @ Jeremy Swayman (Reported),0.5,-0.0327,2026-12-15 06:18,,
-2026-12-15 06:18,2026-12-15,2026020539,NYR @ NJD,ML,,NYR,away,Bovada,205,0.3696,0.3287,0.3492,0.0649,0.8,Dylan Garand (Reported) @ Connor Hellebuyck (Reported),0.3287,0.0025,2026-12-15 06:18,,
-2026-12-15 06:18,2026-12-15,2026020540,TBL @ PIT,ML,,TBL,away,BetUS,-125,0.6069,0.5427,0.5748,0.0347,1.1,Andrei Vasilevskiy (Reported) @ Sergei Murashov (Reported),0.5427,-0.0231,2026-12-15 06:18,,
-2026-12-15 06:18,2026-12-15,2026020544,TOR @ MIN,ML,,MIN,home,BetUS,-185,0.7416,0.6309,0.6863,0.0572,2.0,Anthony Stolarz (Reported) @ Jesper Wallstedt (Confirmed),0.6309,-0.028,2026-12-15 06:18,,
+2026-12-15 06:18,2026-12-15,2026020536,FLA @ BOS,ML,,BOS,home,LowVig.ag,-107,0.5821,0.5,0.541,0.0467,1.2,Jacob Markstrom (Confirmed) @ Jeremy Swayman (Reported),0.4892,-0.0537,2026-12-15 08:38,,
+2026-12-15 06:18,2026-12-15,2026020539,NYR @ NJD,ML,,NYR,away,Bovada,205,0.3696,0.3287,0.3492,0.0649,0.8,Dylan Garand (Reported) @ Connor Hellebuyck (Reported),0.3258,-0.0063,2026-12-15 08:38,,
+2026-12-15 06:18,2026-12-15,2026020540,TBL @ PIT,ML,,TBL,away,BetUS,-125,0.6069,0.5427,0.5748,0.0347,1.1,Andrei Vasilevskiy (Reported) @ Sergei Murashov (Reported),0.5468,-0.0158,2026-12-15 08:38,,
+2026-12-15 06:18,2026-12-15,2026020544,TOR @ MIN,ML,,MIN,home,BetUS,-185,0.7416,0.6309,0.6863,0.0572,2.0,Anthony Stolarz (Reported) @ Jesper Wallstedt (Confirmed),0.6309,-0.028,2026-12-15 08:38,,
