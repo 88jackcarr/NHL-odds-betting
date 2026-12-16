@@ -1,18 +1,16 @@
 {
- "updated": "Wed Dec 16, 3:42 AM CT",
+ "updated": "Wed Dec 16, 4:13 AM CT",
  "run": "close",
  "date": "2026-12-16",
  "has_odds": true,
  "diagnostics": [
-  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
-  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020535).",
-  "xG: used saved data for 1 teams (NYI).",
+  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020535).",
   "xG coverage of recent games: 99% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 8 teams.",
   "Odds: loaded 4 NHL games with prices (4 listed by the API), 4 with over/under lines."
  ],
- "odds_credits_left": "346",
+ "odds_credits_left": "344",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -187,15 +185,15 @@
     "pick": null,
     "line": 6.5,
     "model_over": 0.5393,
-    "market_over": 0.5236,
-    "blend_over": 0.5291,
+    "market_over": 0.5245,
+    "blend_over": 0.5297,
     "push": 0.0,
     "best_over": -117,
     "best_over_book": "BetRivers",
-    "best_under": 103,
-    "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0187,
-    "ev_under": -0.0441
+    "best_under": 105,
+    "best_under_book": "BetMGM",
+    "ev_over": -0.0176,
+    "ev_under": -0.0359
    }
   }
  ],
@@ -273,7 +271,7 @@
    "goalies": "Ilya Sorokin (Reported) @ Scott Wedgewood (Reported)",
    "close_fair": 0.6913,
    "clv": -0.0322,
-   "clv_at": "2026-12-16 03:42",
+   "clv_at": "2026-12-16 04:13",
    "result": null,
    "profit": null
   },
