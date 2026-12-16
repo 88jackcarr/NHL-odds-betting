@@ -1,16 +1,18 @@
 {
- "updated": "Wed Dec 16, 3:17 AM CT",
+ "updated": "Wed Dec 16, 3:42 AM CT",
  "run": "close",
  "date": "2026-12-16",
  "has_odds": true,
  "diagnostics": [
-  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020535).",
+  "xG: MoneyPuck failed for 1 teams, e.g. NYI: RuntimeError no MoneyPuck file found",
+  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020535).",
+  "xG: used saved data for 1 teams (NYI).",
   "xG coverage of recent games: 99% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 8 teams.",
   "Odds: loaded 4 NHL games with prices (4 listed by the API), 4 with over/under lines."
  ],
- "odds_credits_left": "348",
+ "odds_credits_left": "346",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -206,9 +208,9 @@
   "units_staked": 114.4,
   "units_profit": 4.26,
   "roi": 0.0372,
-  "avg_clv": -0.0229,
-  "beat_close_pct": 0.13,
-  "clv_bets": 46
+  "avg_clv": -0.0231,
+  "beat_close_pct": 0.128,
+  "clv_bets": 47
  },
  "record_by_market": {
   "all": {
@@ -220,9 +222,9 @@
    "units_staked": 114.4,
    "units_profit": 4.26,
    "roi": 0.0372,
-   "avg_clv": -0.0229,
-   "beat_close_pct": 0.13,
-   "clv_bets": 46
+   "avg_clv": -0.0231,
+   "beat_close_pct": 0.128,
+   "clv_bets": 47
   },
   "moneyline": {
    "bets": 87,
@@ -233,9 +235,9 @@
    "units_staked": 110.9,
    "units_profit": 3.17,
    "roi": 0.0286,
-   "avg_clv": -0.0229,
-   "beat_close_pct": 0.13,
-   "clv_bets": 46
+   "avg_clv": -0.0231,
+   "beat_close_pct": 0.128,
+   "clv_bets": 47
   },
   "totals": {
    "bets": 3,
@@ -271,7 +273,7 @@
    "goalies": "Ilya Sorokin (Reported) @ Scott Wedgewood (Reported)",
    "close_fair": 0.6913,
    "clv": -0.0322,
-   "clv_at": "2026-12-16 03:17",
+   "clv_at": "2026-12-16 03:42",
    "result": null,
    "profit": null
   },
