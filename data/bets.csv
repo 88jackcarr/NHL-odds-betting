@@ -89,4 +89,4 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-15 06:18,2026-12-15,2026020539,NYR @ NJD,ML,,NYR,away,Bovada,205,0.3696,0.3287,0.3492,0.0649,0.8,Dylan Garand (Reported) @ Connor Hellebuyck (Reported),0.325,-0.0088,2026-12-15 10:50,W,1.64
 2026-12-15 06:18,2026-12-15,2026020540,TBL @ PIT,ML,,TBL,away,BetUS,-125,0.6069,0.5427,0.5748,0.0347,1.1,Andrei Vasilevskiy (Reported) @ Sergei Murashov (Reported),0.5405,-0.0271,2026-12-15 10:50,L,-1.1
 2026-12-15 06:18,2026-12-15,2026020544,TOR @ MIN,ML,,MIN,home,BetUS,-185,0.7416,0.6309,0.6863,0.0572,2.0,Anthony Stolarz (Reported) @ Jesper Wallstedt (Confirmed),0.6291,-0.0308,2026-12-15 10:50,W,1.081
-2026-12-16 01:32,2026-12-16,2026020548,NYI @ COL,ML,,COL,home,BetRivers,-250,0.7912,0.693,0.7421,0.039,2.0,Ilya Sorokin (Reported) @ Scott Wedgewood (Reported),0.7011,-0.0185,2026-12-16 16:48,,
+2026-12-16 01:32,2026-12-16,2026020548,NYI @ COL,ML,,COL,home,BetRivers,-250,0.7912,0.693,0.7421,0.039,2.0,Ilya Sorokin (Reported) @ Scott Wedgewood (Reported),0.7012,-0.0183,2026-12-16 18:51,,
