@@ -90,6 +90,8 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-15 06:18,2026-12-15,2026020540,TBL @ PIT,ML,,TBL,away,BetUS,-125,0.6069,0.5427,0.5748,0.0347,1.1,Andrei Vasilevskiy (Reported) @ Sergei Murashov (Reported),0.5405,-0.0271,2026-12-15 10:50,L,-1.1
 2026-12-15 06:18,2026-12-15,2026020544,TOR @ MIN,ML,,MIN,home,BetUS,-185,0.7416,0.6309,0.6863,0.0572,2.0,Anthony Stolarz (Reported) @ Jesper Wallstedt (Confirmed),0.6291,-0.0308,2026-12-15 10:50,W,1.081
 2026-12-16 01:32,2026-12-16,2026020548,NYI @ COL,ML,,COL,home,BetRivers,-250,0.7912,0.693,0.7421,0.039,2.0,Ilya Sorokin (Reported) @ Scott Wedgewood (Reported),0.7063,-0.0112,2026-12-16 20:01,W,0.8
-2026-12-17 14:05,2026-12-17,2026020551,STL @ BOS,ML,,STL,away,BetOnline.ag,134,0.4797,0.417,0.4484,0.0492,0.9,Joel Hofer (Reported) @ Jeremy Swayman (Confirmed),0.4343,0.0162,2026-12-17 17:46,,
-2026-12-17 14:05,2026-12-17,2026020555,DET @ WSH,ML,,DET,away,BetRivers,170,0.3901,0.3836,0.3868,0.0444,0.7,Michal Postava (Confirmed) @ Logan Thompson (Likely),0.3908,0.0551,2026-12-17 17:46,,
-2026-12-17 14:05,2026-12-17,2026020556,SEA @ CBJ,ML,,SEA,away,BetOnline.ag,168,0.4406,0.3672,0.4039,0.0825,1.2,Philipp Grubauer (Reported) @ Cam Talbot (Confirmed),0.3672,-0.0158,2026-12-17 17:46,,
+2026-12-17 14:05,2026-12-17,2026020551,STL @ BOS,ML,,STL,away,BetOnline.ag,134,0.4797,0.417,0.4484,0.0492,0.9,Joel Hofer (Reported) @ Jeremy Swayman (Confirmed),0.4343,0.0162,2026-12-17 17:46,W,1.206
+2026-12-17 14:05,2026-12-17,2026020555,DET @ WSH,ML,,DET,away,BetRivers,170,0.3901,0.3836,0.3868,0.0444,0.7,Michal Postava (Confirmed) @ Logan Thompson (Likely),0.3908,0.0551,2026-12-17 17:46,W,1.19
+2026-12-17 14:05,2026-12-17,2026020556,SEA @ CBJ,ML,,SEA,away,BetOnline.ag,168,0.4406,0.3672,0.4039,0.0825,1.2,Philipp Grubauer (Reported) @ Cam Talbot (Confirmed),0.3672,-0.0158,2026-12-17 17:46,L,-1.2
+2026-12-18 14:12,2026-12-18,2026020564,ANA @ MIN,ML,,MIN,home,BetUS,-180,0.7264,0.6252,0.6758,0.0513,2.0,Ville Husso (Likely) @ Filip Gustavsson (Likely),0.6252,-0.0274,2026-12-18 14:12,,
+2026-12-18 14:12,2026-12-18,2026020565,CAR @ COL,Total,6.5,Under 6.5,under,BetRivers,-104,0.5895,0.5108,0.5384,0.056,1.5,Pyotr Kochetkov (Reported) @ Scott Wedgewood (Confirmed),0.5108,0.002,2026-12-18 14:12,,
