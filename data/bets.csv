@@ -96,4 +96,4 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-18 14:12,2026-12-18,2026020564,ANA @ MIN,ML,,MIN,home,BetUS,-180,0.7264,0.6252,0.6758,0.0513,2.0,Ville Husso (Likely) @ Filip Gustavsson (Likely),0.6102,-0.0508,2026-12-18 19:00,W,1.111
 2026-12-18 14:12,2026-12-18,2026020565,CAR @ COL,Total,6.5,Under 6.5,under,BetRivers,-104,0.5895,0.5108,0.5384,0.056,1.5,Pyotr Kochetkov (Reported) @ Scott Wedgewood (Confirmed),0.5045,-0.0105,2026-12-18 19:00,L,-1.5
 2026-12-19 13:23,2026-12-19,2026020570,TBL @ TOR,ML,,TBL,away,FanDuel,-134,0.6361,0.5564,0.5963,0.0412,1.4,Dennis Hildeby (Confirmed) @ Anthony Stolarz (Likely),0.5526,-0.035,2026-12-19 17:17,W,1.045
-2026-12-20 13:40,2026-12-20,2026020581,NSH @ NJD,ML,,NSH,away,LowVig.ag,141,0.4899,0.4057,0.4478,0.0792,1.4,Justus Annunen (Confirmed) @ Connor Hellebuyck (Confirmed),0.421,0.0146,2026-12-20 16:14,,
+2026-12-20 13:40,2026-12-20,2026020581,NSH @ NJD,ML,,NSH,away,LowVig.ag,141,0.4899,0.4057,0.4478,0.0792,1.4,Justus Annunen (Confirmed) @ Connor Hellebuyck (Confirmed),0.417,0.005,2026-12-20 17:45,,
