@@ -99,3 +99,4 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-20 13:40,2026-12-20,2026020581,NSH @ NJD,ML,,NSH,away,LowVig.ag,141,0.4899,0.4057,0.4478,0.0792,1.4,Justus Annunen (Confirmed) @ Connor Hellebuyck (Confirmed),0.417,0.005,2026-12-20 17:45,W,1.974
 2026-12-21 16:46,2026-12-21,2026020586,STL @ FLA,ML,,STL,away,BetRivers,190,0.4362,0.3364,0.3863,0.1202,1.6,Jordan Binnington (Confirmed) @ Jacob Markstrom (Confirmed),0.3364,-0.0246,2026-12-21 16:46,W,3.04
 2026-12-21 16:46,2026-12-21,2026020587,CBJ @ PHI,ML,,PHI,home,FanDuel,104,0.5409,0.4848,0.5129,0.0463,1.1,Cam Talbot (Confirmed) @ Joseph Woll (Confirmed),0.4848,-0.011,2026-12-21 16:46,L,-1.1
+2026-12-22 15:08,2026-12-22,2026020594,MTL @ CBJ,ML,,MTL,away,FanDuel,-162,0.6835,0.5994,0.6415,0.0374,1.5,Jacob Fowler (Confirmed) @ Jet Greaves (Reported),0.5994,-0.0306,2026-12-22 15:08,,
