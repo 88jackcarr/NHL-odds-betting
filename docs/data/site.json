@@ -1,6 +1,6 @@
 {
- "updated": "Thu Dec 24, 2:55 PM CT",
- "run": "picks",
+ "updated": "Thu Dec 24, 5:24 PM CT",
+ "run": "close",
  "date": "2026-12-24",
  "has_odds": true,
  "diagnostics": [
@@ -9,7 +9,7 @@
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Odds: loaded 11 NHL games with prices (11 listed by the API), 11 with over/under lines."
  ],
- "odds_credits_left": "262",
+ "odds_credits_left": "260",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
