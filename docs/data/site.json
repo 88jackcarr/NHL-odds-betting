@@ -1,15 +1,17 @@
 {
- "updated": "Thu Dec 24, 5:24 PM CT",
+ "updated": "Thu Dec 24, 6:32 PM CT",
  "run": "close",
  "date": "2026-12-24",
  "has_odds": true,
  "diagnostics": [
-  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020600).",
+  "xG: MoneyPuck failed for 1 teams, e.g. NYR: RuntimeError no MoneyPuck file found",
+  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020600).",
+  "xG: used saved data for 1 teams (NYR).",
   "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Odds: loaded 11 NHL games with prices (11 listed by the API), 11 with over/under lines."
  ],
- "odds_credits_left": "260",
+ "odds_credits_left": "258",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
