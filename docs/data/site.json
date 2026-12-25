@@ -1,7 +1,7 @@
 {
- "updated": "Thu Dec 24, 9:09 PM CT",
- "run": "close",
- "date": "2026-12-24",
+ "updated": "Fri Dec 25, 2:58 PM CT",
+ "run": "picks",
+ "date": "2026-12-25",
  "has_odds": true,
  "diagnostics": [
   "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020600).",
@@ -9,7 +9,7 @@
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Odds: loaded 11 NHL games with prices (11 listed by the API), 11 with over/under lines."
  ],
- "odds_credits_left": "254",
+ "odds_credits_left": "252",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
