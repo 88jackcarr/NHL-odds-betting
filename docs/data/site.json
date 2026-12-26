@@ -1,18 +1,17 @@
 {
- "updated": "Sat Dec 26, 1:47 PM CT",
- "run": "picks",
+ "updated": "Sat Dec 26, 4:40 PM CT",
+ "run": "close",
  "date": "2026-12-26",
  "has_odds": true,
  "diagnostics": [
-  "xG: MoneyPuck failed for 1 teams, e.g. OTT: RuntimeError no MoneyPuck file found",
-  "xG: loaded MoneyPuck data for 32 teams (latest game id 2026020600).",
-  "xG: used saved data for 1 teams (OTT).",
-  "xG coverage of recent games: 100% (needs 75% to be used).",
+  "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020600).",
+  "xG: lowest team coverage: SJS 0%, ANA 100%, BUF 100%, BOS 100%, CBJ 100%",
+  "xG coverage of recent games: 97% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Goalies: Daily Faceoff listed starters for 22 teams.",
   "Odds: loaded 18 NHL games with prices (18 listed by the API), 18 with over/under lines."
  ],
- "odds_credits_left": "242",
+ "odds_credits_left": "240",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -29,41 +28,41 @@
    "time": "5:00 PM",
    "home": "FLA",
    "away": "TBL",
-   "state": "FUT",
+   "state": "PRE",
    "home_streak": -1,
    "away_streak": -2,
-   "model_home": 0.4614,
+   "model_home": 0.4694,
    "pick": null,
    "home_goalie": "Jacob Markstrom",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.035,
+   "home_goalie_gsax": -0.023,
    "home_goalie_swap": 0.0,
    "away_goalie": "Andrei Vasilevskiy",
-   "away_goalie_status": "Likely",
-   "away_goalie_gsax": 0.188,
-   "away_goalie_swap": 0.161,
-   "market_home": 0.5,
-   "blend_home": 0.4807,
-   "best_home": -107,
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.202,
+   "away_goalie_swap": 0.162,
+   "market_home": 0.4892,
+   "blend_home": 0.4793,
+   "best_home": -101,
    "best_home_book": "BetOnline.ag",
-   "best_away": -103,
-   "best_away_book": "BetRivers",
-   "ev_home": -0.0701,
-   "ev_away": 0.0235,
+   "best_away": -110,
+   "best_away_book": "FanDuel",
+   "ev_home": -0.0462,
+   "ev_away": -0.0059,
    "total": {
-    "expected": 6.23,
+    "expected": 6.26,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.54,
-    "market_over": 0.5011,
-    "blend_over": 0.5147,
-    "push": 0.136,
+    "model_over": 0.5477,
+    "market_over": 0.5022,
+    "blend_over": 0.5181,
+    "push": 0.133,
     "best_over": -109,
     "best_over_book": "BetOnline.ag",
-    "best_under": -105,
+    "best_under": -103,
     "best_under_book": "Bovada",
-    "ev_over": -0.0113,
-    "ev_under": -0.0454
+    "ev_over": -0.0057,
+    "ev_under": -0.0436
    }
   },
   {
@@ -74,38 +73,38 @@
    "state": "FUT",
    "home_streak": -4,
    "away_streak": 3,
-   "model_home": 0.5828,
+   "model_home": 0.5788,
    "pick": null,
    "home_goalie": "Michael DiPietro",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": 0.453,
-   "home_goalie_swap": 0.269,
+   "home_goalie_gsax": 0.462,
+   "home_goalie_swap": 0.266,
    "away_goalie": "Semyon Varlamov",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": 0.217,
-   "away_goalie_swap": -0.085,
-   "market_home": 0.5427,
-   "blend_home": 0.5628,
+   "away_goalie_gsax": 0.227,
+   "away_goalie_swap": -0.087,
+   "market_home": 0.5446,
+   "blend_home": 0.5617,
    "best_home": -128,
    "best_home_book": "BetOnline.ag",
    "best_away": 116,
    "best_away_book": "BetRivers",
-   "ev_home": 0.0025,
-   "ev_away": -0.0556,
+   "ev_home": 0.0005,
+   "ev_away": -0.0533,
    "total": {
-    "expected": 6.28,
+    "expected": 6.24,
     "pick": null,
     "line": 6.5,
-    "model_over": 0.4697,
+    "model_over": 0.4633,
     "market_over": 0.4795,
-    "blend_over": 0.4761,
+    "blend_over": 0.4738,
     "push": 0.0,
     "best_over": 102,
     "best_over_book": "BetRivers",
-    "best_under": -117,
-    "best_under_book": "Bovada",
-    "ev_over": -0.0383,
-    "ev_under": -0.0283
+    "best_under": -118,
+    "best_under_book": "DraftKings",
+    "ev_over": -0.0429,
+    "ev_under": -0.0279
    }
   },
   {
@@ -116,38 +115,38 @@
    "state": "FUT",
    "home_streak": 6,
    "away_streak": -2,
-   "model_home": 0.4604,
+   "model_home": 0.4617,
    "pick": null,
    "home_goalie": "Colten Ellis",
    "home_goalie_status": "Likely",
-   "home_goalie_gsax": 0.046,
-   "home_goalie_swap": 0.059,
+   "home_goalie_gsax": 0.056,
+   "home_goalie_swap": 0.057,
    "away_goalie": "Connor Hellebuyck",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": 0.113,
+   "away_goalie_gsax": 0.126,
    "away_goalie_swap": 0.053,
    "market_home": 0.4292,
-   "blend_home": 0.4448,
-   "best_home": 130,
+   "blend_home": 0.4455,
+   "best_home": 127,
    "best_home_book": "Bovada",
-   "best_away": -142,
-   "best_away_book": "DraftKings",
-   "ev_home": 0.023,
-   "ev_away": -0.0538,
+   "best_away": -143,
+   "best_away_book": "BetRivers",
+   "ev_home": 0.0112,
+   "ev_away": -0.0577,
    "total": {
-    "expected": 6.6,
+    "expected": 6.59,
     "pick": null,
     "line": 6.5,
-    "model_over": 0.513,
-    "market_over": 0.5108,
-    "blend_over": 0.5116,
+    "model_over": 0.5142,
+    "market_over": 0.5134,
+    "blend_over": 0.5137,
     "push": 0.0,
-    "best_over": -112,
-    "best_over_book": "DraftKings",
-    "best_under": -102,
-    "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0316,
-    "ev_under": -0.0328
+    "best_over": -113,
+    "best_over_book": "BetRivers",
+    "best_under": 100,
+    "best_under_book": "Bovada",
+    "ev_over": -0.0317,
+    "ev_under": -0.0274
    }
   },
   {
@@ -158,38 +157,38 @@
    "state": "FUT",
    "home_streak": -1,
    "away_streak": -6,
-   "model_home": 0.634,
+   "model_home": 0.6369,
    "pick": null,
    "home_goalie": "Jakub Dobes",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": 0.096,
-   "home_goalie_swap": -0.126,
+   "home_goalie_gsax": 0.106,
+   "home_goalie_swap": -0.129,
    "away_goalie": "Anthony Stolarz",
    "away_goalie_status": "Likely",
-   "away_goalie_gsax": 0.181,
+   "away_goalie_gsax": 0.193,
    "away_goalie_swap": 0.125,
-   "market_home": 0.5861,
-   "blend_home": 0.6101,
-   "best_home": -150,
+   "market_home": 0.5744,
+   "blend_home": 0.6056,
+   "best_home": -145,
    "best_home_book": "BetOnline.ag",
    "best_away": 135,
    "best_away_book": "BetRivers",
-   "ev_home": 0.0168,
-   "ev_away": -0.0836,
+   "ev_home": 0.0233,
+   "ev_away": -0.0733,
    "total": {
-    "expected": 6.11,
+    "expected": 6.12,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.5087,
+    "model_over": 0.5098,
     "market_over": 0.5108,
-    "blend_over": 0.5101,
-    "push": 0.119,
-    "best_over": -113,
-    "best_over_book": "BetOnline.ag",
-    "best_under": -103,
+    "blend_over": 0.5105,
+    "push": 0.12,
+    "best_over": -115,
+    "best_over_book": "BetMGM",
+    "best_under": -101,
     "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0339,
-    "ev_under": -0.0303
+    "ev_over": -0.0402,
+    "ev_under": -0.0227
    }
   },
   {
@@ -200,38 +199,38 @@
    "state": "FUT",
    "home_streak": -1,
    "away_streak": -1,
-   "model_home": 0.78,
+   "model_home": 0.787,
    "pick": null,
    "home_goalie": "Pyotr Kochetkov",
    "home_goalie_status": "Likely",
-   "home_goalie_gsax": 0.033,
+   "home_goalie_gsax": 0.046,
    "home_goalie_swap": 0.051,
    "away_goalie": "Arturs Silovs",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": -0.236,
-   "away_goalie_swap": -0.072,
-   "market_home": 0.7508,
-   "blend_home": 0.7654,
-   "best_home": -345,
-   "best_home_book": "BetRivers",
+   "away_goalie_gsax": -0.223,
+   "away_goalie_swap": -0.07,
+   "market_home": 0.7548,
+   "blend_home": 0.7709,
+   "best_home": -353,
+   "best_home_book": "BetOnline.ag",
    "best_away": 300,
    "best_away_book": "Bovada",
-   "ev_home": -0.0127,
-   "ev_away": -0.0616,
+   "ev_home": -0.0107,
+   "ev_away": -0.0837,
    "total": {
-    "expected": 6.3,
+    "expected": 6.31,
     "pick": null,
     "line": 6.5,
-    "model_over": 0.467,
+    "model_over": 0.4678,
     "market_over": 0.4844,
-    "blend_over": 0.4783,
+    "blend_over": 0.4786,
     "push": 0.0,
     "best_over": 100,
     "best_over_book": "BetMGM",
-    "best_under": -105,
+    "best_under": -112,
     "best_under_book": "BetRivers",
-    "ev_over": -0.0434,
-    "ev_under": 0.0185
+    "ev_over": -0.0428,
+    "ev_under": -0.013
    }
   },
   {
@@ -242,38 +241,38 @@
    "state": "FUT",
    "home_streak": -1,
    "away_streak": 2,
-   "model_home": 0.5656,
+   "model_home": 0.5723,
    "pick": null,
    "home_goalie": "Juuse Saros",
    "home_goalie_status": "Likely",
-   "home_goalie_gsax": -0.059,
+   "home_goalie_gsax": -0.045,
    "home_goalie_swap": -0.031,
    "away_goalie": "Michal Postava",
-   "away_goalie_status": "Reported",
-   "away_goalie_gsax": 0.311,
-   "away_goalie_swap": 0.176,
-   "market_home": 0.5533,
-   "blend_home": 0.5594,
-   "best_home": -133,
-   "best_home_book": "BetOnline.ag",
-   "best_away": 120,
-   "best_away_book": "BetRivers",
-   "ev_home": -0.0199,
-   "ev_away": -0.0307,
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.315,
+   "away_goalie_swap": 0.171,
+   "market_home": 0.5526,
+   "blend_home": 0.5624,
+   "best_home": -132,
+   "best_home_book": "BetRivers",
+   "best_away": 117,
+   "best_away_book": "BetOnline.ag",
+   "ev_home": -0.0115,
+   "ev_away": -0.0505,
    "total": {
-    "expected": 6.17,
+    "expected": 6.18,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.5214,
-    "market_over": 0.5156,
-    "blend_over": 0.5177,
-    "push": 0.129,
+    "model_over": 0.5222,
+    "market_over": 0.513,
+    "blend_over": 0.5162,
+    "push": 0.128,
     "best_over": -115,
     "best_over_book": "BetOnline.ag",
-    "best_under": 100,
-    "best_under_book": "Bovada",
-    "ev_over": -0.0281,
-    "ev_under": -0.0307
+    "best_under": -101,
+    "best_under_book": "BetOnline.ag",
+    "ev_over": -0.0304,
+    "ev_under": -0.0325
    }
   },
   {
@@ -284,38 +283,38 @@
    "state": "FUT",
    "home_streak": -2,
    "away_streak": 1,
-   "model_home": 0.7153,
+   "model_home": 0.7095,
    "pick": null,
    "home_goalie": "Jesper Wallstedt",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.058,
-   "home_goalie_swap": -0.083,
+   "home_goalie_gsax": -0.045,
+   "home_goalie_swap": -0.082,
    "away_goalie": "Stuart Skinner",
    "away_goalie_status": "Confirmed",
-   "away_goalie_gsax": 0.038,
+   "away_goalie_gsax": 0.051,
    "away_goalie_swap": 0.036,
-   "market_home": 0.6548,
-   "blend_home": 0.685,
-   "best_home": -205,
-   "best_home_book": "BetRivers",
-   "best_away": 180,
-   "best_away_book": "DraftKings",
-   "ev_home": 0.0192,
-   "ev_away": -0.1181,
+   "market_home": 0.6575,
+   "blend_home": 0.6835,
+   "best_home": -206,
+   "best_home_book": "BetOnline.ag",
+   "best_away": 185,
+   "best_away_book": "Bovada",
+   "ev_home": 0.0152,
+   "ev_away": -0.0979,
    "total": {
-    "expected": 6.36,
+    "expected": 6.28,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.5442,
+    "model_over": 0.5268,
     "market_over": 0.5156,
-    "blend_over": 0.5256,
-    "push": 0.128,
+    "blend_over": 0.5195,
+    "push": 0.129,
     "best_over": -115,
     "best_over_book": "BetOnline.ag",
-    "best_under": 102,
-    "best_under_book": "Bovada",
-    "ev_over": -0.0151,
-    "ev_under": -0.0364
+    "best_under": 100,
+    "best_under_book": "BetMGM",
+    "ev_over": -0.025,
+    "ev_under": -0.034
    }
   },
   {
@@ -326,38 +325,38 @@
    "state": "FUT",
    "home_streak": 1,
    "away_streak": 4,
-   "model_home": 0.6477,
+   "model_home": 0.6506,
    "pick": null,
    "home_goalie": "Logan Thompson",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": 0.249,
-   "home_goalie_swap": 0.059,
+   "home_goalie_gsax": 0.262,
+   "home_goalie_swap": 0.058,
    "away_goalie": "Jet Greaves",
-   "away_goalie_status": "Likely",
-   "away_goalie_gsax": 0.058,
-   "away_goalie_swap": 0.002,
-   "market_home": 0.6252,
-   "blend_home": 0.6365,
-   "best_home": -176,
+   "away_goalie_status": "Confirmed",
+   "away_goalie_gsax": 0.071,
+   "away_goalie_swap": 0.001,
+   "market_home": 0.6211,
+   "blend_home": 0.6359,
+   "best_home": -173,
    "best_home_book": "BetOnline.ag",
-   "best_away": 163,
-   "best_away_book": "BetUS",
-   "ev_home": -0.0019,
-   "ev_away": -0.044,
+   "best_away": 155,
+   "best_away_book": "BetRivers",
+   "ev_home": 0.0034,
+   "ev_away": -0.0714,
    "total": {
-    "expected": 6.23,
+    "expected": 6.22,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.5197,
-    "market_over": 0.5156,
-    "blend_over": 0.5171,
-    "push": 0.111,
-    "best_over": -115,
+    "model_over": 0.5179,
+    "market_over": 0.5103,
+    "blend_over": 0.5129,
+    "push": 0.113,
+    "best_over": -111,
     "best_over_book": "BetOnline.ag",
-    "best_under": 100,
-    "best_under_book": "Bovada",
-    "ev_over": -0.0296,
-    "ev_under": -0.0303
+    "best_under": -105,
+    "best_under_book": "BetMGM",
+    "ev_over": -0.0222,
+    "ev_under": -0.0435
    }
   },
   {
@@ -368,38 +367,38 @@
    "state": "FUT",
    "home_streak": -5,
    "away_streak": 1,
-   "model_home": 0.6111,
+   "model_home": 0.6169,
    "pick": null,
    "home_goalie": "Dustin Wolf",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.005,
-   "home_goalie_swap": -0.06,
+   "home_goalie_gsax": 0.008,
+   "home_goalie_swap": -0.057,
    "away_goalie": "Leevi Merilainen",
    "away_goalie_status": "Likely",
-   "away_goalie_gsax": -0.219,
+   "away_goalie_gsax": -0.204,
    "away_goalie_swap": 0.055,
    "market_home": 0.612,
-   "blend_home": 0.6116,
+   "blend_home": 0.6145,
    "best_home": -170,
    "best_home_book": "BetUS",
-   "best_away": 155,
+   "best_away": 160,
    "best_away_book": "BetRivers",
-   "ev_home": -0.0287,
-   "ev_away": -0.0095,
+   "ev_home": -0.0241,
+   "ev_away": 0.0024,
    "total": {
-    "expected": 6.57,
+    "expected": 6.62,
     "pick": null,
     "line": 6.5,
-    "model_over": 0.5395,
+    "model_over": 0.5501,
     "market_over": 0.5,
-    "blend_over": 0.5138,
+    "blend_over": 0.5175,
     "push": 0.0,
     "best_over": -105,
     "best_over_book": "DraftKings",
     "best_under": -108,
     "best_under_book": "BetOnline.ag",
-    "ev_over": 0.0032,
-    "ev_under": -0.0636
+    "ev_over": 0.0104,
+    "ev_under": -0.0708
    }
   },
   {
@@ -410,38 +409,38 @@
    "state": "FUT",
    "home_streak": 1,
    "away_streak": -2,
-   "model_home": 0.4698,
+   "model_home": 0.4749,
    "pick": null,
    "home_goalie": "Anton Forsberg",
    "home_goalie_status": "Reported",
-   "home_goalie_gsax": 0.036,
+   "home_goalie_gsax": 0.048,
    "home_goalie_swap": 0.084,
    "away_goalie": "Karel Vejmelka",
    "away_goalie_status": "Reported",
-   "away_goalie_gsax": -0.105,
+   "away_goalie_gsax": -0.092,
    "away_goalie_swap": 0.041,
    "market_home": 0.4615,
-   "blend_home": 0.4657,
-   "best_home": 115,
-   "best_home_book": "Bovada",
-   "best_away": -124,
+   "blend_home": 0.4682,
+   "best_home": 110,
+   "best_home_book": "DraftKings",
+   "best_away": -122,
    "best_away_book": "BetRivers",
-   "ev_home": 0.0012,
-   "ev_away": -0.0347,
+   "ev_home": -0.0168,
+   "ev_away": -0.0323,
    "total": {
-    "expected": 6.19,
+    "expected": 6.2,
     "pick": null,
     "line": 6.0,
-    "model_over": 0.5246,
-    "market_over": 0.522,
-    "blend_over": 0.5229,
-    "push": 0.121,
-    "best_over": -118,
-    "best_over_book": "BetOnline.ag",
+    "model_over": 0.5261,
+    "market_over": 0.5217,
+    "blend_over": 0.5233,
+    "push": 0.12,
+    "best_over": -117,
+    "best_over_book": "Bovada",
     "best_under": 102,
     "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0298,
-    "ev_under": -0.0319
+    "ev_over": -0.0259,
+    "ev_under": -0.0326
    }
   },
   {
@@ -452,44 +451,38 @@
    "state": "FUT",
    "home_streak": 5,
    "away_streak": -1,
-   "model_home": 0.34,
-   "pick": {
-    "team": "VGK",
-    "side": "away",
-    "odds": -155,
-    "ev": 0.0357,
-    "stake": 1.4
-   },
+   "model_home": 0.3598,
+   "pick": null,
    "home_goalie": "Alex Nedeljkovic",
    "home_goalie_status": "Confirmed",
-   "home_goalie_gsax": -0.132,
-   "home_goalie_swap": 0.068,
+   "home_goalie_gsax": -0.339,
+   "home_goalie_swap": 0.177,
    "away_goalie": "Adin Hill",
-   "away_goalie_status": "Reported",
-   "away_goalie_gsax": -0.094,
-   "away_goalie_swap": 0.023,
-   "market_home": 0.4009,
-   "blend_home": 0.3705,
-   "best_home": 140,
-   "best_home_book": "BetRivers",
+   "away_goalie_status": "Likely",
+   "away_goalie_gsax": -0.082,
+   "away_goalie_swap": 0.024,
+   "market_home": 0.4004,
+   "blend_home": 0.3801,
+   "best_home": 142,
+   "best_home_book": "Bovada",
    "best_away": -155,
    "best_away_book": "BetOnline.ag",
-   "ev_home": -0.1109,
-   "ev_away": 0.0357,
+   "ev_home": -0.0802,
+   "ev_away": 0.0198,
    "total": {
-    "expected": 6.39,
+    "expected": 6.51,
     "pick": null,
     "line": 6.5,
-    "model_over": 0.4905,
-    "market_over": 0.4892,
-    "blend_over": 0.4896,
+    "model_over": 0.5125,
+    "market_over": 0.4911,
+    "blend_over": 0.4986,
     "push": 0.0,
     "best_over": -104,
     "best_over_book": "BetOnline.ag",
-    "best_under": -112,
-    "best_under_book": "BetOnline.ag",
-    "ev_over": -0.0396,
-    "ev_under": -0.0339
+    "best_under": -110,
+    "best_under_book": "BetUS",
+    "ev_over": -0.022,
+    "ev_under": -0.0427
    }
   }
  ],
@@ -502,9 +495,9 @@
   "units_staked": 129.7,
   "units_profit": 9.32,
   "roi": 0.0719,
-  "avg_clv": -0.0205,
-  "beat_close_pct": 0.164,
-  "clv_bets": 55
+  "avg_clv": -0.0204,
+  "beat_close_pct": 0.161,
+  "clv_bets": 56
  },
  "record_by_market": {
   "all": {
@@ -516,9 +509,9 @@
    "units_staked": 129.7,
    "units_profit": 9.32,
    "roi": 0.0719,
-   "avg_clv": -0.0205,
-   "beat_close_pct": 0.164,
-   "clv_bets": 55
+   "avg_clv": -0.0204,
+   "beat_close_pct": 0.161,
+   "clv_bets": 56
   },
   "moneyline": {
    "bets": 97,
@@ -529,9 +522,9 @@
    "units_staked": 124.7,
    "units_profit": 9.74,
    "roi": 0.0781,
-   "avg_clv": -0.0207,
-   "beat_close_pct": 0.167,
-   "clv_bets": 54
+   "avg_clv": -0.0206,
+   "beat_close_pct": 0.164,
+   "clv_bets": 55
   },
   "totals": {
    "bets": 4,
@@ -565,9 +558,9 @@
    "ev": 0.0357,
    "stake": 1.4,
    "goalies": "Adin Hill (Reported) @ Alex Nedeljkovic (Confirmed)",
-   "close_fair": 0.5991,
-   "clv": -0.0144,
-   "clv_at": "2026-12-26 13:47",
+   "close_fair": 0.5996,
+   "clv": -0.0135,
+   "clv_at": "2026-12-26 16:40",
    "result": null,
    "profit": null
   },
@@ -1945,9 +1938,9 @@
    "goalie_swap_diff"
   ],
   "overall": {
-   "log_loss": 0.6659,
-   "brier": 0.2368,
-   "accuracy": 0.5877
+   "log_loss": 0.6665,
+   "brier": 0.2371,
+   "accuracy": 0.5859
   },
   "baselines": {
    "always_home_rate": {
@@ -1962,142 +1955,142 @@
    }
   },
   "goalie_effect": {
-   "log_loss_without": 0.6657,
-   "log_loss_with": 0.6659,
+   "log_loss_without": 0.6664,
+   "log_loss_with": 0.6665,
    "helps": false
   },
   "streak_effect": {
-   "log_loss_without_streaks": 0.6658,
-   "log_loss_with_streaks": 0.6659,
+   "log_loss_without_streaks": 0.6665,
+   "log_loss_with_streaks": 0.6665,
    "helps": false
   },
   "per_season": [
    {
     "season": "2022-23",
     "games": 1400,
-    "log_loss": 0.6613,
-    "brier": 0.2345,
+    "log_loss": 0.661,
+    "brier": 0.2343,
     "accuracy": 0.6
    },
    {
     "season": "2023-24",
     "games": 1400,
-    "log_loss": 0.6588,
-    "brier": 0.2334,
-    "accuracy": 0.605
+    "log_loss": 0.6605,
+    "brier": 0.2342,
+    "accuracy": 0.6057
    },
    {
     "season": "2024-25",
     "games": 1398,
-    "log_loss": 0.6638,
-    "brier": 0.2359,
-    "accuracy": 0.5858
+    "log_loss": 0.6649,
+    "brier": 0.2363,
+    "accuracy": 0.5794
    },
    {
     "season": "2025-26",
     "games": 1394,
-    "log_loss": 0.6847,
-    "brier": 0.2459,
-    "accuracy": 0.5481
+    "log_loss": 0.6846,
+    "brier": 0.2458,
+    "accuracy": 0.5459
    },
    {
     "season": "2026-27",
     "games": 600,
-    "log_loss": 0.6542,
-    "brier": 0.2311,
+    "log_loss": 0.6552,
+    "brier": 0.2316,
     "accuracy": 0.615
    }
   ],
   "calibration": [
    {
-    "predicted": 0.173,
-    "actual": 0.233,
-    "games": 43
+    "predicted": 0.177,
+    "actual": 0.231,
+    "games": 39
    },
    {
-    "predicted": 0.259,
-    "actual": 0.324,
-    "games": 244
+    "predicted": 0.26,
+    "actual": 0.328,
+    "games": 204
    },
    {
     "predicted": 0.358,
-    "actual": 0.391,
-    "games": 676
+    "actual": 0.398,
+    "games": 693
    },
    {
     "predicted": 0.453,
-    "actual": 0.475,
-    "games": 1495
+    "actual": 0.471,
+    "games": 1511
    },
    {
     "predicted": 0.55,
-    "actual": 0.527,
-    "games": 1809
+    "actual": 0.531,
+    "games": 1844
    },
    {
     "predicted": 0.646,
-    "actual": 0.628,
-    "games": 1274
+    "actual": 0.623,
+    "games": 1289
    },
    {
     "predicted": 0.741,
-    "actual": 0.733,
-    "games": 528
+    "actual": 0.737,
+    "games": 510
    },
    {
-    "predicted": 0.828,
-    "actual": 0.836,
-    "games": 122
+    "predicted": 0.826,
+    "actual": 0.842,
+    "games": 101
    }
   ],
   "importance": [
    {
     "feature": "elo_diff",
-    "weight": 0.2699
+    "weight": 0.3055
    },
    {
     "feature": "xg_season_diff",
-    "weight": 0.223
+    "weight": 0.1677
    },
    {
     "feature": "away_b2b",
-    "weight": 0.1287
+    "weight": 0.1288
    },
    {
     "feature": "xg5_l10_diff",
-    "weight": 0.1056
+    "weight": 0.1143
    },
    {
     "feature": "win_l10_diff",
-    "weight": -0.0889
+    "weight": -0.0943
    },
    {
     "feature": "home_b2b",
-    "weight": -0.0807
-   },
-   {
-    "feature": "rest_diff",
-    "weight": 0.0364
-   },
-   {
-    "feature": "gd_l10_diff",
-    "weight": -0.0299
-   },
-   {
-    "feature": "goalie_swap_diff",
-    "weight": 0.0212
+    "weight": -0.0787
    },
    {
     "feature": "gd_season_diff",
-    "weight": 0.0165
+    "weight": 0.0447
+   },
+   {
+    "feature": "rest_diff",
+    "weight": 0.0385
+   },
+   {
+    "feature": "gd_l10_diff",
+    "weight": -0.0289
+   },
+   {
+    "feature": "goalie_swap_diff",
+    "weight": 0.023
    },
    {
     "feature": "streak_diff",
-    "weight": 0.0165
+    "weight": 0.0161
    },
    {
     "feature": "xg_l10_diff",
-    "weight": 0.0075
+    "weight": -0.0033
    }
   ],
   "note": "This measures prediction quality, not betting ROI. Free historical odds aren't available, so real ROI and closing line value are tracked going forward in the bet log."
@@ -2130,39 +2123,39 @@
     "calibration": [
      {
       "predicted": 0.526,
-      "actual": 0.52,
+      "actual": 0.53,
       "games": 1239
      },
      {
       "predicted": 0.567,
+      "actual": 0.549,
+      "games": 1238
+     },
+     {
+      "predicted": 0.593,
       "actual": 0.565,
       "games": 1238
      },
      {
-      "predicted": 0.592,
-      "actual": 0.561,
-      "games": 1238
-     },
-     {
       "predicted": 0.62,
-      "actual": 0.59,
+      "actual": 0.592,
       "games": 1238
      },
      {
-      "predicted": 0.665,
-      "actual": 0.625,
+      "predicted": 0.666,
+      "actual": 0.624,
       "games": 1239
      }
     ]
    },
    "6.5": {
-    "log_loss": 0.6905,
+    "log_loss": 0.6906,
     "log_loss_baseline": 0.6907,
     "over_rate": 0.459,
     "calibration": [
      {
       "predicted": 0.41,
-      "actual": 0.416,
+      "actual": 0.413,
       "games": 1239
      },
      {
@@ -2172,17 +2165,17 @@
      },
      {
       "predicted": 0.478,
-      "actual": 0.459,
+      "actual": 0.46,
       "games": 1238
      },
      {
-      "predicted": 0.51,
-      "actual": 0.478,
+      "predicted": 0.511,
+      "actual": 0.488,
       "games": 1238
      },
      {
-      "predicted": 0.573,
-      "actual": 0.504,
+      "predicted": 0.574,
+      "actual": 0.496,
       "games": 1239
      }
     ]
