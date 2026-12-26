@@ -1,16 +1,15 @@
 {
- "updated": "Fri Dec 25, 5:23 PM CT",
+ "updated": "Fri Dec 25, 6:23 PM CT",
  "run": "close",
  "date": "2026-12-25",
  "has_odds": true,
  "diagnostics": [
   "xG: loaded MoneyPuck data for 33 teams (latest game id 2026020600).",
-  "xG: lowest team coverage: SJS 0%, ANA 100%, BUF 100%, BOS 100%, CBJ 100%",
-  "xG coverage of recent games: 97% (needs 75% to be used).",
+  "xG coverage of recent games: 100% (needs 75% to be used).",
   "Goalies: starter known for 100% of recent games (needs 75% to be used).",
   "Odds: loaded 11 NHL games with prices (11 listed by the API), 11 with over/under lines."
  ],
- "odds_credits_left": "250",
+ "odds_credits_left": "248",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
@@ -1474,9 +1473,9 @@
    "goalie_swap_diff"
   ],
   "overall": {
-   "log_loss": 0.6665,
-   "brier": 0.2371,
-   "accuracy": 0.5859
+   "log_loss": 0.6659,
+   "brier": 0.2368,
+   "accuracy": 0.5877
   },
   "baselines": {
    "always_home_rate": {
@@ -1491,142 +1490,142 @@
    }
   },
   "goalie_effect": {
-   "log_loss_without": 0.6664,
-   "log_loss_with": 0.6665,
+   "log_loss_without": 0.6657,
+   "log_loss_with": 0.6659,
    "helps": false
   },
   "streak_effect": {
-   "log_loss_without_streaks": 0.6665,
-   "log_loss_with_streaks": 0.6665,
+   "log_loss_without_streaks": 0.6658,
+   "log_loss_with_streaks": 0.6659,
    "helps": false
   },
   "per_season": [
    {
     "season": "2022-23",
     "games": 1400,
-    "log_loss": 0.661,
-    "brier": 0.2343,
+    "log_loss": 0.6613,
+    "brier": 0.2345,
     "accuracy": 0.6
    },
    {
     "season": "2023-24",
     "games": 1400,
-    "log_loss": 0.6605,
-    "brier": 0.2342,
-    "accuracy": 0.6057
+    "log_loss": 0.6588,
+    "brier": 0.2334,
+    "accuracy": 0.605
    },
    {
     "season": "2024-25",
     "games": 1398,
-    "log_loss": 0.6649,
-    "brier": 0.2363,
-    "accuracy": 0.5794
+    "log_loss": 0.6638,
+    "brier": 0.2359,
+    "accuracy": 0.5858
    },
    {
     "season": "2025-26",
     "games": 1394,
-    "log_loss": 0.6846,
-    "brier": 0.2458,
-    "accuracy": 0.5459
+    "log_loss": 0.6847,
+    "brier": 0.2459,
+    "accuracy": 0.5481
    },
    {
     "season": "2026-27",
     "games": 600,
-    "log_loss": 0.6552,
-    "brier": 0.2316,
+    "log_loss": 0.6542,
+    "brier": 0.2311,
     "accuracy": 0.615
    }
   ],
   "calibration": [
    {
-    "predicted": 0.177,
-    "actual": 0.231,
-    "games": 39
+    "predicted": 0.173,
+    "actual": 0.233,
+    "games": 43
    },
    {
-    "predicted": 0.26,
-    "actual": 0.328,
-    "games": 204
+    "predicted": 0.259,
+    "actual": 0.324,
+    "games": 244
    },
    {
     "predicted": 0.358,
-    "actual": 0.398,
-    "games": 693
+    "actual": 0.391,
+    "games": 676
    },
    {
     "predicted": 0.453,
-    "actual": 0.471,
-    "games": 1511
+    "actual": 0.475,
+    "games": 1495
    },
    {
     "predicted": 0.55,
-    "actual": 0.531,
-    "games": 1844
+    "actual": 0.527,
+    "games": 1809
    },
    {
     "predicted": 0.646,
-    "actual": 0.623,
-    "games": 1289
+    "actual": 0.628,
+    "games": 1274
    },
    {
     "predicted": 0.741,
-    "actual": 0.737,
-    "games": 510
+    "actual": 0.733,
+    "games": 528
    },
    {
-    "predicted": 0.826,
-    "actual": 0.842,
-    "games": 101
+    "predicted": 0.828,
+    "actual": 0.836,
+    "games": 122
    }
   ],
   "importance": [
    {
     "feature": "elo_diff",
-    "weight": 0.3055
+    "weight": 0.2699
    },
    {
     "feature": "xg_season_diff",
-    "weight": 0.1677
+    "weight": 0.223
    },
    {
     "feature": "away_b2b",
-    "weight": 0.1288
+    "weight": 0.1287
    },
    {
     "feature": "xg5_l10_diff",
-    "weight": 0.1143
+    "weight": 0.1056
    },
    {
     "feature": "win_l10_diff",
-    "weight": -0.0943
+    "weight": -0.0889
    },
    {
     "feature": "home_b2b",
-    "weight": -0.0787
-   },
-   {
-    "feature": "gd_season_diff",
-    "weight": 0.0447
+    "weight": -0.0807
    },
    {
     "feature": "rest_diff",
-    "weight": 0.0385
+    "weight": 0.0364
    },
    {
     "feature": "gd_l10_diff",
-    "weight": -0.0289
+    "weight": -0.0299
    },
    {
     "feature": "goalie_swap_diff",
-    "weight": 0.023
+    "weight": 0.0212
+   },
+   {
+    "feature": "gd_season_diff",
+    "weight": 0.0165
    },
    {
     "feature": "streak_diff",
-    "weight": 0.0161
+    "weight": 0.0165
    },
    {
     "feature": "xg_l10_diff",
-    "weight": -0.0033
+    "weight": 0.0075
    }
   ],
   "note": "This measures prediction quality, not betting ROI. Free historical odds aren't available, so real ROI and closing line value are tracked going forward in the bet log."
@@ -1659,39 +1658,39 @@
     "calibration": [
      {
       "predicted": 0.526,
-      "actual": 0.53,
+      "actual": 0.52,
       "games": 1239
      },
      {
       "predicted": 0.567,
-      "actual": 0.549,
-      "games": 1238
-     },
-     {
-      "predicted": 0.593,
       "actual": 0.565,
       "games": 1238
      },
      {
-      "predicted": 0.62,
-      "actual": 0.592,
+      "predicted": 0.592,
+      "actual": 0.561,
       "games": 1238
      },
      {
-      "predicted": 0.666,
-      "actual": 0.624,
+      "predicted": 0.62,
+      "actual": 0.59,
+      "games": 1238
+     },
+     {
+      "predicted": 0.665,
+      "actual": 0.625,
       "games": 1239
      }
     ]
    },
    "6.5": {
-    "log_loss": 0.6906,
+    "log_loss": 0.6905,
     "log_loss_baseline": 0.6907,
     "over_rate": 0.459,
     "calibration": [
      {
       "predicted": 0.41,
-      "actual": 0.413,
+      "actual": 0.416,
       "games": 1239
      },
      {
@@ -1701,17 +1700,17 @@
      },
      {
       "predicted": 0.478,
-      "actual": 0.46,
+      "actual": 0.459,
       "games": 1238
      },
      {
-      "predicted": 0.511,
-      "actual": 0.488,
+      "predicted": 0.51,
+      "actual": 0.478,
       "games": 1238
      },
      {
-      "predicted": 0.574,
-      "actual": 0.496,
+      "predicted": 0.573,
+      "actual": 0.504,
       "games": 1239
      }
     ]
