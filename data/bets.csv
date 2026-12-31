@@ -106,6 +106,6 @@ logged_at,date,game_id,matchup,market,line,pick,side,book,odds,model_prob,market
 2026-12-29 15:57,2026-12-29,2026020627,DAL @ OTT,ML,,DAL,away,FanDuel,134,0.4845,0.417,0.4507,0.0547,1.0,Jake Oettinger (Confirmed) @ Linus Ullmark (Confirmed),0.417,-0.0242,2026-12-29 15:57,L,-1.0
 2026-12-29 15:57,2026-12-29,2026020632,SJS @ CGY,ML,,CGY,home,BetRivers,-124,0.6118,0.5351,0.5734,0.0359,1.1,Eric Comrie (Reported) @ Dustin Wolf (Confirmed),0.5427,-0.0196,2026-12-29 18:21,W,0.887
 2026-12-29 15:57,2026-12-29,2026020634,NJD @ UTA,ML,,NJD,away,BetOnline.ag,106,0.5313,0.4783,0.5048,0.0398,0.9,Connor Hellebuyck (Likely) @ Karel Vejmelka (Confirmed),0.4758,-0.0199,2026-12-29 19:27,L,-0.9
-2026-12-30 15:42,2026-12-30,2026020638,BUF @ FLA,ML,,BUF,away,LowVig.ag,169,0.461,0.3721,0.4165,0.1205,1.8,Ukko-Pekka Luukkonen (Confirmed) @ Jacob Markstrom (Confirmed),0.3721,0.0008,2026-12-30 15:42,,
-2026-12-30 15:42,2026-12-30,2026020639,EDM @ BOS,ML,,BOS,home,LowVig.ag,120,0.4987,0.447,0.4728,0.0403,0.8,Devon Levi (Likely) @ Michael DiPietro (Confirmed),0.4388,-0.0347,2026-12-30 18:24,,
+2026-12-30 15:42,2026-12-30,2026020638,BUF @ FLA,ML,,BUF,away,LowVig.ag,169,0.461,0.3721,0.4165,0.1205,1.8,Ukko-Pekka Luukkonen (Confirmed) @ Jacob Markstrom (Confirmed),0.3721,0.0008,2026-12-30 15:42,L,-1.8
+2026-12-30 15:42,2026-12-30,2026020639,EDM @ BOS,ML,,BOS,home,LowVig.ag,120,0.4987,0.447,0.4728,0.0403,0.8,Devon Levi (Likely) @ Michael DiPietro (Confirmed),0.4388,-0.0347,2026-12-30 18:24,L,-0.8
 2026-12-30 15:42,2026-12-30,2026020641,TOR @ LAK,ML,,LAK,home,LowVig.ag,-152,0.6565,0.5885,0.6225,0.0321,1.2,Sergei Bobrovsky (Reported) @ Anton Forsberg (Confirmed),0.5853,-0.0296,2026-12-30 20:08,,
