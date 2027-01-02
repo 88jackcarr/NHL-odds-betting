@@ -1,5 +1,5 @@
 {
- "updated": "Fri Jan 1, 8:25 PM CT",
+ "updated": "Fri Jan 1, 9:30 PM CT",
  "run": "close",
  "date": "2027-01-01",
  "has_odds": true,
@@ -10,7 +10,7 @@
   "Goalies: Daily Faceoff listed starters for 10 teams.",
   "Odds: loaded 14 NHL games with prices (14 listed by the API), 14 with over/under lines."
  ],
- "odds_credits_left": "484",
+ "odds_credits_left": "482",
  "xg_used": true,
  "goalies_used": true,
  "settings": {
